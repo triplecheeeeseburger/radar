@@ -68,7 +68,7 @@
       "tldr": "Project Zero cuts its disclosure window to 60 days in 2027 and 30 in 2028, because AI shrinks the time from bug to exploit. An attacker quietly swapped a hosted DeepSeek model for an uncensored copy on Prime Intellect, and OpenRouter caught it. Agentic commerce is growing fast: Stripe reports agent wallet spend up nearly 80x since September, and Shopify starts paying agent makers for promoted placements. At the same time, $1B+ platforms want agents blocked, while Vercel and Anthropic ship tools that give agents more reach. Washington weighs public disclosure for Chinese open-weight model use. Five US outages in six days, with no attack confirmed."
     },
     "2026-11-23": {
-      "tldr": "Slower Thanksgiving week. Dario Amodei calls chat a **temporary interface**, while Visa ships an **agent wallet** that verifies an agent with a card and pays it in a stablecoin. Search interest in **OpenClaw** has collapsed, institutionalized agents won for now. An uncensored Inkling 2 Mini now runs fast on M4 Macs."
+      "tldr": "Slower Thanksgiving week, busy Black Friday. Stripe says **Black Friday** was the biggest day yet for agent spending, up 95% on the prior Friday and 99x its September level. Leopold Aschenbrenner's 167-page **Situational Awareness LP** letter argues for superintelligence by 2028; a Refine audit finds gaps in its logic and models. Dario Amodei calls chat a **temporary interface**, and Visa ships an **agent wallet** that verifies an agent with a card and pays it in a stablecoin. Search interest in **OpenClaw** has collapsed; institutionalized agents won for now. An uncensored Inkling 2 Mini now runs fast on M4 Macs."
     }
   },
   "entries": [
@@ -6824,6 +6824,84 @@
       "added": "2026-11-27",
       "week": "2026-11-23",
       "status": "curated"
+    },
+    {
+      "id": "2026-11-29-ernietedeschi-black-friday-agentic-record",
+      "url": "https://x.com/ernietedeschi/status/2126761033972727947",
+      "title": "Stripe: Black Friday was the busiest day yet for agent shopping, with spend up 95% on the prior Friday and 99x its September level",
+      "author": "Ernie Tedeschi (@ernietedeschi)",
+      "source": "X",
+      "added": "2026-11-29",
+      "posted": "2026-11-28",
+      "week": "2026-11-23",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 6.5,
+      "status": "curated",
+      "blurb": "Stripe's chief economist reports Link agent wallet data. Black Friday volume was 36% above the previous record day, November 25. Against the prior Friday, agent shoppers grew 49% and made 71% more purchases, and one third were first-time agent buyers. Thanksgiving itself looked like a normal Thursday. Retail is now the top agent spend category, at twice its October share. Stripe still gives growth as an index, not dollar totals. 173K views.",
+      "take": "Agentic spend doubled from the prior Friday, and was up nearly 100x from September",
+      "related": []
+    },
+    {
+      "id": "2026-11-29-bengolub-refine-audits-salp-letter",
+      "url": "https://x.com/ben_golub/status/2126792052361076931",
+      "title": "Refine audits Situational Awareness LP's 167-page letter and finds gaps in its logic, models and charts",
+      "author": "Ben Golub (@ben_golub)",
+      "source": "X",
+      "added": "2026-11-29",
+      "posted": "2026-11-28",
+      "week": "2026-11-23",
+      "topics": [
+        "ai",
+        "frontier models",
+        "culture"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "Ben Golub, a Northwestern economist and Refine co-founder, ran Leopold Aschenbrenner's investor letter through Refine's review tool. Findings: the letter says superintelligence shortens corporate lifespans but reads low stock multiples as markets expecting an AI stall. It values Anthropic, its top holding, at 9.3x 2027 revenue while treating Apple, Microsoft and Nvidia as short-lived. It labels its R&D automation curve an assumption, not a fit. It also cuts robot labor cost from $22 to $1 an hour with no rationale. Golub posted a correction to one finding. 227K views.",
+      "related": []
+    },
+    {
+      "id": "2026-11-29-spermcapital-leopold-salp-letter-summary",
+      "url": "https://x.com/SpermCapital/status/2126625795741483230",
+      "title": "A Chinese-language summary of Leopold Aschenbrenner's new 167-page investor letter: superintelligence by 2027–28 and a repricing of global assets",
+      "author": "美股金虫哥 (@SpermCapital)",
+      "source": "X",
+      "added": "2026-11-29",
+      "posted": "2026-11-28",
+      "week": "2026-11-23",
+      "topics": [
+        "ai",
+        "frontier models",
+        "culture"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "A secondhand summary of the Situational Awareness LP letter. Its claims: AI already speeds its own R&D by 1.5–2x, possibly 3x in 2027. Anthropic's internal use is about one third of all Claude compute. Lab revenue could pass $1T annualized by end of 2027. H100 rent could reach hundreds of dollars an hour. Nvidia's moat may erode. Politics, not technology, becomes the main risk to AI progress. 78K views.",
+      "take": "Leopold's predictions have been the focus of a lot of commentary this week in SV circles. to be taken with multiple grains of salt",
+      "related": []
+    },
+    {
+      "id": "2026-11-29-akulgupta30-rsa-2048-rumor",
+      "url": "https://x.com/AkulGupta30/status/2126817350557298967",
+      "title": "Unconfirmed rumor: a frontier AI lab has broken 2048-bit RSA; an AI security founder posts a migration checklist",
+      "author": "Akul Gupta (@AkulGupta30)",
+      "source": "X",
+      "added": "2026-11-29",
+      "posted": "2026-11-28",
+      "week": "2026-11-23",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "The co-founder of MindFort (YC X25) passes on a rumor with no source or evidence. His advice holds without the rumor: replace RSA SSH keys with Ed25519, move TLS chains to ECC, treat RSA-signed updates and JWTs as forgeable, and adopt hybrid post-quantum key exchange (X25519 + ML-KEM). He says Bitcoin, AES-encrypted data, Signal and WhatsApp would not be affected. 208K views.",
+      "take": "lots of salt",
+      "related": []
     }
   ]
 }
