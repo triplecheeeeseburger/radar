@@ -69,6 +69,9 @@
     },
     "2026-11-23": {
       "tldr": "Slower Thanksgiving week, busy Black Friday. Stripe says **Black Friday** was the biggest day yet for agent spending, up 95% on the prior Friday and 99x its September level. Leopold Aschenbrenner's 167-page **Situational Awareness LP** letter argues for superintelligence by 2028; a Refine audit finds gaps in its logic and models. Dario Amodei calls chat a **temporary interface**, and Visa ships an **agent wallet** that verifies an agent with a card and pays it in a stablecoin. Search interest in **OpenClaw** has collapsed; institutionalized agents won for now. An uncensored Inkling 2 Mini now runs fast on M4 Macs."
+    },
+    "2026-11-30": {
+      "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Google will route Workspace agents through its own **MCP servers** from February. Agent shopping keeps climbing over Cyber Monday: Forter puts **Muse** at 53% of agent orders, and xAI pushes Grok Bot as a buyer. OpenRouter users spent more on Google models than Anthropic's for the first time this year. Delaware's **AI-run company** bill goes to lawmakers in January."
     }
   },
   "entries": [
@@ -6901,6 +6904,178 @@
       "status": "curated",
       "blurb": "The co-founder of MindFort (YC X25) passes on a rumor with no source or evidence. His advice holds without the rumor: replace RSA SSH keys with Ed25519, move TLS chains to ECC, treat RSA-signed updates and JWTs as forgeable, and adopt hybrid post-quantum key exchange (X25519 + ML-KEM). He says Bitcoin, AES-encrypted data, Signal and WhatsApp would not be affected. 208K views.",
       "take": "lots of salt",
+      "related": []
+    },
+    {
+      "id": "2026-11-30-darioamodei-pace-the-frontier-2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": "Dario Amodei, 'We Must Pace the Frontier, Part 2': five rules for frontier labs, including a legal waiting period before a model can help build its successor",
+      "author": "Dario Amodei",
+      "source": "Web",
+      "added": "2026-11-30",
+      "posted": "2026-11-30",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "frontier models",
+        "policy"
+      ],
+      "score": 6.5,
+      "status": "curated",
+      "blurb": "Anthropic's CEO proposes five rules. Frontier labs run risk assessments before internal training and deployment, not only before release. Government or licensed third parties test models and can block releases. Embedded evaluators get employee-like access. A 60–90 day waiting period stops a much stronger model from improving the next one. Capability thresholds block models that lack matching safety gains. Anthropic says it delayed its next pretraining run by at least six weeks, moved dozens of staff from capabilities to safety work, and fixed over 18,000 internal security issues. He opposes federal preemption of state rules without a federal law.",
+      "related": []
+    },
+    {
+      "id": "2026-11-30-davidpawlan-google-workspace-agent-rules",
+      "url": "https://x.com/DavidPawlan/status/2127448965419311379?s=20",
+      "title": "Google sets new rules for AI agents in Workspace: from February 2027, agents must use Google's MCP servers or CLI, identify themselves, and pay above a free daily allowance",
+      "author": "David Pawlan (@DavidPawlan)",
+      "source": "X",
+      "added": "2026-11-30",
+      "posted": "2026-11-30",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 6.0,
+      "status": "curated",
+      "blurb": "Per Google's Workspace Updates blog: from February 1, 2027, agents that use Gmail, Docs, Calendar and other Workspace apps must go through Google's MCP servers or the Workspace CLI, not direct API calls. Agents must identify themselves so admins can manage them like apps. Admins can require user confirmation for sensitive actions, such as sharing data or reading external files. A new AI Tools Addendum limits how long agents keep some Workspace data. Use above daily free allowances is billed from April 1, 2027. 4.9K views.",
+      "related": []
+    },
+    {
+      "id": "2026-11-30-tanayj-forter-agent-order-share",
+      "url": "https://x.com/tanayj/status/2127161603275808852?s=20",
+      "title": "Forter data: Muse completed 53% of agent orders last week, ahead of ChatGPT at 20%, Grok Bot at 19% and Instinct at 6%",
+      "author": "Tanay Jaipuria (@tanayj)",
+      "source": "X",
+      "added": "2026-11-30",
+      "posted": "2026-11-29",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "Fraud-prevention firm Forter's split of agent-placed orders over the week of Black Friday. A merchant replies that ChatGPT sends more shoppers to its site, so the figures likely count only orders the agent completes end to end. 65K views.",
+      "related": []
+    },
+    {
+      "id": "2026-11-30-openrouter-google-passes-anthropic-spend",
+      "url": "https://x.com/OpenRouter/status/2127441848339988867?s=20",
+      "title": "OpenRouter: users spent more on Google models than Anthropic models for the first time in 2026",
+      "author": "OpenRouter (@OpenRouter)",
+      "source": "X",
+      "added": "2026-11-30",
+      "posted": "2026-11-30",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "frontier models",
+        "ecosystem"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "On November 29, Google was the top model maker by total spend on OpenRouter, passing Anthropic for the first time this year. The figure covers one day. The post promotes Gemini 4 Neon. 298K views.",
+      "related": []
+    },
+    {
+      "id": "2026-11-30-stocksavvyshay-muse-users-shopping",
+      "url": "https://x.com/StockSavvyShay/status/2127470916015939613?s=20",
+      "title": "Claim: Meta's Muse users are up ~148%, shopping is now its top use case, and a quarter of shoppers average over $200",
+      "author": "Shay Boloor (@StockSavvyShay)",
+      "source": "X",
+      "added": "2026-11-30",
+      "posted": "2026-11-30",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "A stock commentator argues Meta could become the shopping layer for retailers and earn transaction revenue on top of ads. The post cites no source or time period for the figures. 40K views.",
+      "related": [
+        "2026-11-30-tanayj-forter-agent-order-share"
+      ]
+    },
+    {
+      "id": "2026-11-30-insiderpaper-delaware-ai-run-companies",
+      "url": "https://x.com/TheInsiderPaper/status/2126355932213047547?s=20",
+      "title": "Delaware prepares a bill that would let AI agents run companies with no human directors or officers",
+      "author": "Insider Paper (@TheInsiderPaper)",
+      "source": "X",
+      "added": "2026-11-30",
+      "posted": "2026-11-27",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "policy"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "Delaware's Secretary of State proposed the Artificial Intelligence Company (AIC) this summer, with Norm Ai: a new entity managed by an AI agent, tested first in a 30-month sandbox. Lawmakers are expected to take up the draft in January. Legal scholars question who is liable when an AI-run company causes harm. 43K views.",
+      "take": "this popped up in summer and goes to lawmakers in January, so eyes on Delaware",
+      "related": []
+    },
+    {
+      "id": "2026-11-30-rchen1386-kavukcuoglu-gemini-roadmap",
+      "url": "https://x.com/rchen1386/status/2127250280517607500?s=20",
+      "title": "DeepMind's Koray Kavukcuoglu on Gemini: agents already run experiments on allocated compute, the architecture changes every six months, and chain of thought is never rewarded",
+      "author": "Royce Chen (@rchen1386)",
+      "source": "X",
+      "added": "2026-11-30",
+      "posted": "2026-11-29",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "frontier models"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "A Chinese-language summary of Kavukcuoglu's 46-minute podcast. He says no single test will mark AGI; real products with large user bases expose the gaps. Gemini work already relies heavily on current models, but it is not yet full self-improvement. He expects a different architecture within five years. Google does not reward chain of thought, so models keep reasoning in plain language that can be monitored. 102K views.",
+      "take": "Prof. Hannah Fry in conversation with Deep Mind's Kavukcuoglu",
+      "related": []
+    },
+    {
+      "id": "2026-11-30-mistralai-clipstral",
+      "url": "https://x.com/MistralAI/status/2127405079850271079?s=20",
+      "title": "Mistral releases Clipstral, a 1.2B open-weight model that embeds images, video and multilingual text in one space",
+      "author": "Mistral AI (@MistralAI)",
+      "source": "X",
+      "added": "2026-11-30",
+      "posted": "2026-11-30",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "frontier models"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "Mistral says Clipstral leads open-weight multimodal models up to 4B parameters on image and video retrieval. It runs on one H100 or H200, on-premise or in a private cloud. Search, classification and deduplication become nearest-neighbour lookups. Weights, code and a tech report are public. 111K views.",
+      "related": []
+    },
+    {
+      "id": "2026-11-30-shirishh-internet-users-not-human",
+      "url": "https://x.com/shiri_shh/status/2127404013092233718?s=20",
+      "title": "'The primary users of the internet are no longer human'",
+      "author": "shirish (@shiri_shh)",
+      "source": "X",
+      "added": "2026-11-30",
+      "posted": "2026-11-30",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "culture"
+      ],
+      "score": 3.0,
+      "status": "curated",
+      "blurb": "A viral post quotes the line with no source and no data. 99K views.",
       "related": []
     }
   ]
