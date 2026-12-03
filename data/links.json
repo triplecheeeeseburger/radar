@@ -1772,7 +1772,9 @@
       "status": "curated",
       "blurb": "Apple's marketing email for the new Mac mini, powered by M6 and M5 Pro chips, describes it as a personal AI powerhouse built to handle 'agentic AI workflows' alongside daily productivity, a phrase now appearing in mainstream hardware marketing.",
       "take": "new mac mini pitched as agentic workflow computer in their mkt email. unsurprising",
-      "related": []
+      "related": [
+        "2026-12-02-pamir-lapis-one-agent-computer-ships"
+      ]
     },
     {
       "id": "2026-08-28-openai-webmcp-challenge-official-page",
@@ -3030,7 +3032,9 @@
         "2026-10-22-josephzhou-ai-hardware-catalog-127-devices",
         "2026-10-30-subvocal-silent-speech-glasses-yc",
         "2026-11-02-cyclon-ai-phone-yc-f26",
-        "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform"
+        "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030",
+        "2026-12-02-muse-charm-on-sale-299"
       ]
     },
     {
@@ -4338,7 +4342,8 @@
         "2026-10-22-josephzhou-ai-hardware-catalog-127-devices",
         "2026-11-02-cyclon-ai-phone-yc-f26",
         "2026-11-03-nordic-nrf71-wifi6-years-on-battery",
-        "2026-11-04-calif-lockdown-mode-jailbreak-persists-ios-update"
+        "2026-11-04-calif-lockdown-mode-jailbreak-persists-ios-update",
+        "2026-12-02-pamir-lapis-one-agent-computer-ships"
       ]
     },
     {
@@ -5512,7 +5517,8 @@
         "2026-10-30-subvocal-silent-speech-glasses-yc",
         "2026-10-16-esp32-agent-controls-stock-iphone",
         "2026-11-03-siri-ai-open-to-all-developers-app-intents",
-        "2026-11-05-quest-personal-agent-profiler-memory-phone-use"
+        "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
+        "2026-12-02-muse-charm-on-sale-299"
       ]
     },
     {
@@ -5566,7 +5572,8 @@
         "2026-10-28-opera-webai-local-node-singularity",
         "2026-11-06-nous-arete-27b-qwen-fine-tune-western-values",
         "2026-11-09-report-anthropic-gpu-firmware-locks-unapproved-models",
-        "2026-11-15-claude-managed-agents-self-hosted-private-beta"
+        "2026-11-15-claude-managed-agents-self-hosted-private-beta",
+        "2026-12-02-amazon-ergo-1-1t-open-weight-agentic-model"
       ]
     },
     {
@@ -5896,7 +5903,8 @@
         "2026-11-02-cyclon-ai-phone-yc-f26",
         "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
         "2026-11-27-openclaw-search-interest-collapsed",
-        "2026-11-27-paula-dozsa-tolan-interview-ai-companions-language"
+        "2026-11-27-paula-dozsa-tolan-interview-ai-companions-language",
+        "2026-12-02-muse-charm-on-sale-299"
       ]
     },
     {
@@ -5944,7 +5952,8 @@
         "aside-sota-claim",
         "aside-arc-switcher",
         "2026-09-03-browser-use-link-single-use-cards",
-        "2026-09-04-garry-tan-aside-agent-browser-endorsement"
+        "2026-09-04-garry-tan-aside-agent-browser-endorsement",
+        "2026-12-02-pamir-lapis-one-agent-computer-ships"
       ]
     },
     {
@@ -5971,7 +5980,8 @@
         "2026-10-20-vals-deepseek-beats-gpt-6-sol-offensive-cyber",
         "2026-11-02-revolut-decagon-open-weight-models-production",
         "2026-11-09-report-anthropic-gpu-firmware-locks-unapproved-models",
-        "2026-11-27-uncensored-inkling-2-mini-m4-apple-silicon"
+        "2026-11-27-uncensored-inkling-2-mini-m4-apple-silicon",
+        "2026-12-02-amazon-ergo-1-1t-open-weight-agentic-model"
       ]
     },
     {
@@ -6090,7 +6100,8 @@
       "related": [
         "2026-10-10-lessin-agentic-commerce-doom-loop",
         "2026-10-28-instinct-shop-pay-checkout-anywhere",
-        "2026-11-05-uber-only-4-rides-booked-by-ai-agents-halloween-week"
+        "2026-11-05-uber-only-4-rides-booked-by-ai-agents-halloween-week",
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030"
       ]
     },
     {
@@ -6116,7 +6127,8 @@
         "2026-11-02-instinct-textbook-ai-boom-failure-thesis",
         "2026-11-03-siri-ai-open-to-all-developers-app-intents",
         "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
-        "2026-11-27-amodei-chat-is-temporary-next-interface"
+        "2026-11-27-amodei-chat-is-temporary-next-interface",
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030"
       ]
     },
     {
@@ -6164,7 +6176,8 @@
         "anthropic-position-open-weights-models",
         "2026-11-02-revolut-decagon-open-weight-models-production",
         "2026-11-06-nous-arete-27b-qwen-fine-tune-western-values",
-        "2026-11-27-uncensored-inkling-2-mini-m4-apple-silicon"
+        "2026-11-27-uncensored-inkling-2-mini-m4-apple-silicon",
+        "2026-12-02-amazon-ergo-1-1t-open-weight-agentic-model"
       ]
     },
     {
@@ -6236,7 +6249,8 @@
         "2026-10-16-anthropic-acquires-opaque-confidential-ai",
         "2026-11-02-revolut-decagon-open-weight-models-production",
         "2026-11-02-claude-self-assessment-safety-report-every-chat",
-        "2026-11-09-claude-fable-5-2-release-rauch-cloud-sandboxes"
+        "2026-11-09-claude-fable-5-2-release-rauch-cloud-sandboxes",
+        "2026-12-02-pamir-lapis-one-agent-computer-ships"
       ]
     },
     {
@@ -6531,7 +6545,8 @@
       "blurb": "A clip of Andrej Karpathy saying a 1B-parameter model can outperform most current LLMs, because large models spend capacity memorizing facts that do not matter. His view: capability comes from a small cognitive core plus tools and feedback loops, not model size.",
       "take": "the benchmark is now 1b models",
       "related": [
-        "2026-11-19-joshzemon-sutskever-2023"
+        "2026-11-19-joshzemon-sutskever-2023",
+        "2026-12-02-amazon-ergo-1-1t-open-weight-agentic-model"
       ]
     },
     {
@@ -6652,7 +6667,8 @@
       "blurb": "Stripe's chief economist publishes agentic commerce data before the holiday season. Daily spend on Link Agent Wallet, which pays for agents such as Muse, Instinct and Grok, was nearly 80 times higher in mid-November than on September 1, and doubled in the last month. Over 40% of spend went to airfare, travel and lodging, about a third to retail. Stripe gives growth as an index, not dollar totals.",
       "take": "More than half of consumers who make one agentic purchase come back to make at least a second, typically in the same spending category.",
       "related": [
-        "2026-11-21-davidpawlan-shopify-promoted-placements"
+        "2026-11-21-davidpawlan-shopify-promoted-placements",
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030"
       ]
     },
     {
@@ -6722,7 +6738,8 @@
       ],
       "added": "2026-11-27",
       "week": "2026-11-23",
-      "status": "curated"
+      "status": "curated",
+      "take": "one-click install for consumers or bust."
     },
     {
       "id": "2026-11-27-uncensored-inkling-2-mini-m4-apple-silicon",
@@ -6881,7 +6898,7 @@
         "frontier models",
         "culture"
       ],
-      "score": 5.0,
+      "score": 5,
       "status": "curated",
       "blurb": "A secondhand summary of the Situational Awareness LP letter. Its claims: AI already speeds its own R&D by 1.5–2x, possibly 3x in 2027. Anthropic's internal use is about one third of all Claude compute. Lab revenue could pass $1T annualized by end of 2027. H100 rent could reach hundreds of dollars an hour. Nvidia's moat may erode. Politics, not technology, becomes the main risk to AI progress. 78K views.",
       "take": "Leopold's predictions have been the focus of a lot of commentary this week in SV circles. to be taken with multiple grains of salt",
@@ -6900,7 +6917,7 @@
         "cybersecurity",
         "ai"
       ],
-      "score": 4.0,
+      "score": 4,
       "status": "curated",
       "blurb": "The co-founder of MindFort (YC X25) passes on a rumor with no source or evidence. His advice holds without the rumor: replace RSA SSH keys with Ed25519, move TLS chains to ECC, treat RSA-signed updates and JWTs as forgeable, and adopt hybrid post-quantum key exchange (X25519 + ML-KEM). He says Bitcoin, AES-encrypted data, Signal and WhatsApp would not be affected. 208K views.",
       "take": "lots of salt",
@@ -6939,7 +6956,7 @@
         "agentic workflows",
         "ecosystem"
       ],
-      "score": 6.0,
+      "score": 6,
       "status": "curated",
       "blurb": "Per Google's Workspace Updates blog: from February 1, 2027, agents that use Gmail, Docs, Calendar and other Workspace apps must go through Google's MCP servers or the Workspace CLI, not direct API calls. Agents must identify themselves so admins can manage them like apps. Admins can require user confirmation for sensitive actions, such as sharing data or reading external files. A new AI Tools Addendum limits how long agents keep some Workspace data. Use above daily free allowances is billed from April 1, 2027. 4.9K views.",
       "related": []
@@ -6977,7 +6994,7 @@
         "frontier models",
         "ecosystem"
       ],
-      "score": 5.0,
+      "score": 5,
       "status": "curated",
       "blurb": "On November 29, Google was the top model maker by total spend on OpenRouter, passing Anthropic for the first time this year. The figure covers one day. The post promotes Gemini 4 Neon. 298K views.",
       "related": []
@@ -6996,7 +7013,7 @@
         "agentic workflows",
         "ecosystem"
       ],
-      "score": 5.0,
+      "score": 5,
       "status": "curated",
       "blurb": "A stock commentator argues Meta could become the shopping layer for retailers and earn transaction revenue on top of ads. The post cites no source or time period for the figures. 40K views.",
       "related": [
@@ -7017,7 +7034,7 @@
         "agentic workflows",
         "policy"
       ],
-      "score": 5.0,
+      "score": 5,
       "status": "curated",
       "blurb": "Delaware's Secretary of State proposed the Artificial Intelligence Company (AIC) this summer, with Norm Ai: a new entity managed by an AI agent, tested first in a 30-month sandbox. Lawmakers are expected to take up the draft in January. Legal scholars question who is liable when an AI-run company causes harm. 43K views.",
       "take": "this popped up in summer and goes to lawmakers in January, so eyes on Delaware",
@@ -7055,7 +7072,7 @@
         "ai",
         "frontier models"
       ],
-      "score": 4.0,
+      "score": 4,
       "status": "curated",
       "blurb": "Mistral says Clipstral leads open-weight multimodal models up to 4B parameters on image and video retrieval. It runs on one H100 or H200, on-premise or in a private cloud. Search, classification and deduplication become nearest-neighbour lookups. Weights, code and a tech report are public. 111K views.",
       "related": []
@@ -7073,10 +7090,109 @@
         "ai",
         "culture"
       ],
-      "score": 3.0,
+      "score": 3,
       "status": "curated",
       "blurb": "A viral post quotes the line with no source and no data. 99K views.",
       "related": []
+    },
+    {
+      "id": "2026-12-02-amazon-ergo-1-1t-open-weight-agentic-model",
+      "url": "https://x.com/choblin29/status/2127832133813284867?s=20",
+      "title": "Amazon announces Ergo, a 1.1 trillion-parameter open-weight model for coding and agents, said to beat Claude Opus 5.5 and GPT-6 Astra on DeepSWE",
+      "author": "Choblin (@choblin29)",
+      "source": "X",
+      "posted": "2026-12-01",
+      "topics": [
+        "frontier models",
+        "ai",
+        "agentic workflows"
+      ],
+      "score": 8,
+      "blurb": "Announced at AWS re:Invent: a Mixture-of-Experts model with 55B active parameters per token, over 400 tokens per second, and up to 2,200 on Trainium3SR hardware. It ranks first among open-weight models on FrontierSWE v2, and Amazon positions it as an American alternative to Chinese open models. Benchmarks are Amazon's own. 311K views.",
+      "take": "to test",
+      "related": [
+        "2026-11-02-revolut-decagon-open-weight-models-production",
+        "2026-11-06-nous-arete-27b-qwen-fine-tune-western-values",
+        "2026-11-09-report-anthropic-gpu-firmware-locks-unapproved-models",
+        "2026-11-19-yarilo7brigada-karpathy-1b"
+      ],
+      "added": "2026-12-02",
+      "week": "2026-11-30",
+      "status": "curated"
+    },
+    {
+      "id": "2026-12-02-evercore-mahaney-muse-45b-revenue-2030",
+      "url": "https://x.com/firesidealpha/status/2127446231295369339",
+      "title": "Evercore's Mark Mahaney: Meta's Muse has no consumer agent rival yet and could add at least $45B in annual revenue from 2030",
+      "author": "Fireside Alpha (@firesidealpha)",
+      "source": "X",
+      "posted": "2026-11-30",
+      "topics": [
+        "agentic workflows",
+        "ai"
+      ],
+      "score": 7,
+      "blurb": "Mahaney's estimate combines subscription, transaction, and ad revenue, and cites Evercore survey work in which almost 50% of Muse users say they would pay a subscription. He expects Google to back its own version within months. An analyst projection, not a company figure. 53K views.",
+      "related": [
+        "2026-09-23-muse-charm-keychain-device",
+        "2026-11-09-opentable-190k-agent-covers-vs-uber-doordash",
+        "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
+        "2026-11-22-ernietedeschi-stripe-agentic-spend",
+        "2026-12-02-muse-charm-on-sale-299"
+      ],
+      "added": "2026-12-02",
+      "week": "2026-11-30",
+      "status": "curated"
+    },
+    {
+      "id": "2026-12-02-muse-charm-on-sale-299",
+      "url": "https://www.meta.com/muse-charm/",
+      "title": "Meta puts Muse Charm on sale at $299: 'the first device made for Muse', a pocketable AI agent and notetaker with one-press access",
+      "author": "Meta",
+      "source": "Web",
+      "posted": "2026-12-02",
+      "topics": [
+        "agentic workflows",
+        "innovation",
+        "ai"
+      ],
+      "score": 6.5,
+      "blurb": "The product page pitches a dedicated home for the Muse agent: press once and ask for anything, with a name, look, and voice the owner chooses and preferences it learns over time. Checkout runs through Muse itself ('Buy with Muse').",
+      "take": "a hard sell at $299 and I'm unsure who this is for. iPhone is still best, (Apple) watch even. But I ordered it and will see first hand",
+      "related": [
+        "2026-09-23-muse-charm-keychain-device",
+        "2026-11-02-cyclon-ai-phone-yc-f26",
+        "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030"
+      ],
+      "added": "2026-12-02",
+      "week": "2026-11-30",
+      "status": "curated"
+    },
+    {
+      "id": "2026-12-02-pamir-lapis-one-agent-computer-ships",
+      "url": "https://www.pamir.ai",
+      "title": "Pamir's Lapis One, a dedicated Linux computer for agents with a built-in KVM to control other machines, reaches early adopters",
+      "author": "Pamir",
+      "source": "Web",
+      "posted": "2026-12-02",
+      "topics": [
+        "agentic workflows",
+        "innovation",
+        "ai"
+      ],
+      "score": 6,
+      "blurb": "A 247 g Debian-based device with an 8-core RK3576, 8 GB RAM, a 6 TOPS NPU, battery, and Tailscale built in. Its Agent KVM port captures another computer's screen at 2K and emulates keyboard and mouse, so the agent works on its own hardware. The roadmap lists 140 first units, then 10,000-plus in December.",
+      "take": "Pamir shipped the first batch and their agentic computer is in early adopter's hands. Mine arrived and is in KVM mode with a Mac Mini that's training a local AI model atm",
+      "related": [
+        "2026-08-28-apple-mac-mini-agentic-ai-marketing",
+        "2026-10-16-esp32-agent-controls-stock-iphone",
+        "2026-11-06-aside-computer-use-mac-windows",
+        "2026-11-15-claude-managed-agents-self-hosted-private-beta"
+      ],
+      "added": "2026-12-02",
+      "week": "2026-11-30",
+      "status": "curated"
     }
   ]
 }
