@@ -71,7 +71,7 @@
       "tldr": "Slower Thanksgiving week, busy Black Friday. Stripe says **Black Friday** was the biggest day yet for agent spending, up 95% on the prior Friday and 99x its September level. Leopold Aschenbrenner's 167-page **Situational Awareness LP** letter argues for superintelligence by 2028; a Refine audit finds gaps in its logic and models. Dario Amodei calls chat a **temporary interface**, and Visa ships an **agent wallet** that verifies an agent with a card and pays it in a stablecoin. Search interest in **OpenClaw** has collapsed; institutionalized agents won for now. An uncensored Inkling 2 Mini now runs fast on M4 Macs."
     },
     "2026-11-30": {
-      "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Google will route Workspace agents through its own **MCP servers** from February. Agent shopping keeps climbing over Cyber Monday: Forter puts **Muse** at 53% of agent orders, and xAI pushes Grok Bot as a buyer. OpenRouter users spent more on Google models than Anthropic's for the first time this year. Delaware's **AI-run company** bill goes to lawmakers in January. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. Meta puts the **Muse Charm** on sale at $299, while Evercore projects at least $45B a year from Muse by 2030."
+      "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February. Aside raises $6M and ships 2.0. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
     }
   },
   "entries": [
@@ -7193,6 +7193,144 @@
       "added": "2026-12-02",
       "week": "2026-11-30",
       "status": "curated"
+    },
+    {
+      "id": "2026-12-04-davidpawlan-muse-usage-numbers",
+      "url": "https://x.com/DavidPawlan/status/2128899522130497975?s=20",
+      "title": "First Muse usage estimates: about 9M daily users in November, 15–20% 30-day retention, and roughly $1 a day per user to run",
+      "author": "David Pawlan (@DavidPawlan)",
+      "source": "X",
+      "added": "2026-12-04",
+      "posted": "2026-12-04",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 6.5,
+      "status": "curated",
+      "blurb": "P Equity Research's expert note puts Meta's Muse at about 9M daily and 20–30M monthly users in mid-to-late November, with retention of about 40% after one day, 20–25% after seven and 15–20% after thirty. Shopping is the second use case after content creation. At about $1 per daily user, running Muse would cost about $270M a month. These are expert-call estimates, not Meta figures. 2.2K views.",
+      "take": "9M daily users at $1 a day per user to run.",
+      "related": []
+    },
+    {
+      "id": "2026-12-04-hyojunat-aside-seed-2-0",
+      "url": "https://x.com/hyojun_at/status/2129023065740939336",
+      "title": "Aside raises a $6M seed from YC and angels including Vercel's Guillermo Rauch, and ships Aside 2.0 with sub-profiles for agents",
+      "author": "jun (@hyojun_at)",
+      "source": "X",
+      "added": "2026-12-04",
+      "posted": "2026-12-04",
+      "week": "2026-11-30",
+      "topics": [
+        "browsers",
+        "ai",
+        "agentic workflows"
+      ],
+      "score": 6.0,
+      "status": "curated",
+      "blurb": "Angels also include Tuomas Artman (Linear), Dane Knecht (Cloudflare) and Bryan Kim. Aside 2.0 uses 30% less RAM, syncs chat history and memory across devices, and adds sub-profiles so agents can work in several accounts at once. Aside claims 89% on the Odysseys 2 browser agent benchmark, a new high. 62K views.",
+      "take": "sunk cost fallacy for more investment, but maybe there's still a blind spot in agentic browsers niche",
+      "related": []
+    },
+    {
+      "id": "2026-12-04-gaddipatiharsha-slashy-prose",
+      "url": "https://x.com/GaddipatiHarsha/status/2128546643347988749?s=20",
+      "title": "Slashy Labs launches Prose, a writing model it says passes as human to AI detectors 92% of the time",
+      "author": "Harsha from Slashy (@GaddipatiHarsha)",
+      "source": "X",
+      "added": "2026-12-04",
+      "posted": "2026-12-03",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "frontier models"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "Slashy says Pangram and GPTZero rate Prose's text as human 92% of the time, against 3% for frontier models, and that blind readers preferred it 94% of the time. Both tests are Slashy's own. It is already used for AI sales outreach, SEO blog posts and social posts. The launch thread was written by Prose. 540K views.",
+      "take": "Prose is the first model that writes like a human being",
+      "related": []
+    },
+    {
+      "id": "2026-12-04-mtslive-muse-privacy-instinct",
+      "url": "https://x.com/MTSlive/status/2128633332607091064?s=20",
+      "title": "humans& researcher Niloofar Mireshghallah: Muse is the only personal agent with a confidential VM, and Instinct is 'a bit shady'",
+      "author": "MTS (@MTSlive)",
+      "source": "X",
+      "added": "2026-12-04",
+      "posted": "2026-12-03",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "cybersecurity"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "In an interview clip, the privacy researcher says Muse runs in a confidential VM that Meta employees cannot see into. She warns that most personal agents keep user data and can build profiles of users, and says Instinct's practices did not look good when she reviewed them. 29K views.",
+      "take": "the guys split users in individual VMs, and that's already cool, but not enough",
+      "related": []
+    },
+    {
+      "id": "2026-12-04-mtslive-china-ai-microdramas",
+      "url": "https://x.com/MTSlive/status/2128907760113005014?s=20",
+      "title": "China cracks down on 'vulgar' AI-generated microdramas after viral claims they use 55% of the country's AI tokens",
+      "author": "MTS (@MTSlive)",
+      "source": "X",
+      "added": "2026-12-04",
+      "posted": "2026-12-04",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "policy",
+        "culture"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "About 430,000 soap operas with sub-one-minute episodes launched in China in the first eight months of 2026. Polymarket separately reports 500,000 microdramas removed to fight addictive content, in a post with 4.5M views. The 55% token figure is a viral claim with no source. 26K views.",
+      "take": "55%-of-tokens.",
+      "related": []
+    },
+    {
+      "id": "2026-12-04-sebjohnsonuk-twin-european-agent",
+      "url": "https://x.com/SebJohnsonUK/status/2128605110599315619?s=20",
+      "title": "Twin, a European personal agent backed by Hugging Face's Clément Delangue and Thomas Wolf, pitches itself as an alternative to Muse and Instinct",
+      "author": "Seb Johnson (@SebJohnsonUK)",
+      "source": "X",
+      "added": "2026-12-04",
+      "posted": "2026-12-03",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "Built by founder Hugo Mercier, Twin watches a user's connected apps, such as email, tracks relevant threads and completes tasks, and asks for confirmation when needed. Romain Huet is also a backer. 22K views.",
+      "take": "Europe gets its own personal agent, backed by the Hugging Face founders",
+      "related": []
+    },
+    {
+      "id": "2026-12-04-dylanolivagrows-google-deceptive-authorship",
+      "url": "https://www.instagram.com/p/Dghqbt5FYlb/",
+      "title": "Google's guidelines flag AI headshots, made-up names and false credentials as deceptive authorship that marks a page low quality",
+      "author": "Dylan Oliva (@dylanolivagrows)",
+      "source": "Instagram",
+      "added": "2026-12-04",
+      "posted": "2026-12-03",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "web dev"
+      ],
+      "score": 3.5,
+      "status": "curated",
+      "blurb": "An SEO marketer points to a line in Google's SEO fundamentals documentation: avoid deceptive authorship information. Faking human expert authors with AI headshots or invented names counts as deception, and Google's quality systems treat deception as a sign of a low-quality page. The post's headline says Google is punishing AI photos, which overstates the guidance. 863 likes.",
+      "take": "Google targets fake authors",
+      "related": []
     }
   ]
 }
