@@ -71,7 +71,7 @@
       "tldr": "Slower Thanksgiving week, busy Black Friday. Stripe says **Black Friday** was the biggest day yet for agent spending, up 95% on the prior Friday and 99x its September level. Leopold Aschenbrenner's 167-page **Situational Awareness LP** letter argues for superintelligence by 2028; a Refine audit finds gaps in its logic and models. Dario Amodei calls chat a **temporary interface**, and Visa ships an **agent wallet** that verifies an agent with a card and pays it in a stablecoin. Search interest in **OpenClaw** has collapsed; institutionalized agents won for now. An uncensored Inkling 2 Mini now runs fast on M4 Macs."
     },
     "2026-11-30": {
-      "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February. Aside raises $6M and ships 2.0. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
+      "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February. Aside raises $6M and ships 2.0, and an Opera survey finds 36% of mainstream users have never switched browsers. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
     }
   },
   "entries": [
@@ -7330,6 +7330,25 @@
       "status": "curated",
       "blurb": "An SEO marketer points to a line in Google's SEO fundamentals documentation: avoid deceptive authorship information. Faking human expert authors with AI headshots or invented names counts as deception, and Google's quality systems treat deception as a sign of a low-quality page. The post's headline says Google is punishing AI photos, which overstates the guidance. 863 likes.",
       "take": "Google targets fake authors",
+      "related": []
+    },
+    {
+      "id": "2026-12-04-opera-state-of-browser-choice-1",
+      "url": "https://www.opera.com/research/state-of-browser-choice/part-1",
+      "title": "Opera's State of Browser Choice survey: 36% of mainstream browser users have never switched, and 16% didn't know they could",
+      "author": "Opera",
+      "source": "Web",
+      "added": "2026-12-04",
+      "posted": "2026-12-04",
+      "week": "2026-11-30",
+      "topics": [
+        "browsers",
+        "ai",
+        "ecosystem"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "Part 1 of a Pollfish survey of 925 US adults, split into 500 Chrome, Edge and Safari users and 425 users of alternative browsers. 71% say their main browser lacks something: speed, ad blocking, a VPN or built-in AI. Privacy (27%) and speed (26%) top the reasons to switch. AI is a minor factor: 15% say their browser lacks built-in AI. 48% of Gen Z use more than one browser. Opera sells several browsers and published the report, and it does not disclose field dates or margins of error.",
       "related": []
     }
   ]
