@@ -72,6 +72,9 @@
     },
     "2026-11-30": {
       "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Sam Altman says OpenAI also wants **capability caps** that rise only once safety is shown, and a faster move to post-quantum encryption. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February, and Apple reportedly explores an App Store for agents. Aside raises $6M and ships 2.0, and an Opera survey finds 36% of mainstream users have never switched browsers. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
+    },
+    "2026-12-07": {
+      "tldr": ""
     }
   },
   "entries": [
@@ -348,7 +351,8 @@
       "status": "curated",
       "blurb": "Weighted down deliberately: the underlying claims (145% better retrieval than Opus 4.8/GPT-5.5, 100B-token window, 6.9x cheaper) have no published benchmarks per the community note, and the post is a paid partnership. The kernel of truth — memory is the frontier after raw capability — is real; the numbers aren't verified. Share with that caveat.",
       "related": [
-        "2026-11-05-quest-personal-agent-profiler-memory-phone-use"
+        "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
+        "2026-12-07-interoperable-context-working-group-notion-openai-microsoft-nvidia"
       ]
     },
     {
@@ -3034,7 +3038,8 @@
         "2026-11-02-cyclon-ai-phone-yc-f26",
         "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
         "2026-12-02-evercore-mahaney-muse-45b-revenue-2030",
-        "2026-12-02-muse-charm-on-sale-299"
+        "2026-12-02-muse-charm-on-sale-299",
+        "2026-12-07-siegler-third-times-a-muse-charm-ai-vs-iphone"
       ]
     },
     {
@@ -5518,7 +5523,8 @@
         "2026-10-16-esp32-agent-controls-stock-iphone",
         "2026-11-03-siri-ai-open-to-all-developers-app-intents",
         "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
-        "2026-12-02-muse-charm-on-sale-299"
+        "2026-12-02-muse-charm-on-sale-299",
+        "2026-12-07-siegler-third-times-a-muse-charm-ai-vs-iphone"
       ]
     },
     {
@@ -5645,7 +5651,8 @@
         "2026-09-23-isenberg-muse-connectors-13-predictions",
         "2026-11-02-cyclon-ai-phone-yc-f26",
         "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
-        "2026-11-27-amodei-chat-is-temporary-next-interface"
+        "2026-11-27-amodei-chat-is-temporary-next-interface",
+        "2026-12-07-meta-muse-launches-in-eu"
       ]
     },
     {
@@ -5904,7 +5911,8 @@
         "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
         "2026-11-27-openclaw-search-interest-collapsed",
         "2026-11-27-paula-dozsa-tolan-interview-ai-companions-language",
-        "2026-12-02-muse-charm-on-sale-299"
+        "2026-12-02-muse-charm-on-sale-299",
+        "2026-12-07-interoperable-context-working-group-notion-openai-microsoft-nvidia"
       ]
     },
     {
@@ -6128,7 +6136,9 @@
         "2026-11-03-siri-ai-open-to-all-developers-app-intents",
         "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
         "2026-11-27-amodei-chat-is-temporary-next-interface",
-        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030"
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030",
+        "2026-12-07-meta-muse-launches-in-eu",
+        "2026-12-07-siegler-third-times-a-muse-charm-ai-vs-iphone"
       ]
     },
     {
@@ -6357,7 +6367,9 @@
       "status": "curated",
       "blurb": "Anthropic adds Code Mode to Claude Code as an opt-in experiment. Claude writes scripts that chain tools together, instead of calling each tool one at a time, and can reply while long commands still run. Users enable it with an environment variable.",
       "take": "Code Mode bypasses MCPs and writes its own scripts to chain tools together",
-      "related": []
+      "related": [
+        "2026-12-07-interoperable-context-working-group-notion-openai-microsoft-nvidia"
+      ]
     },
     {
       "id": "2026-11-19-oanaolt-platforms-block-agents",
@@ -6959,7 +6971,9 @@
       "score": 6,
       "status": "curated",
       "blurb": "Per Google's Workspace Updates blog: from February 1, 2027, agents that use Gmail, Docs, Calendar and other Workspace apps must go through Google's MCP servers or the Workspace CLI, not direct API calls. Agents must identify themselves so admins can manage them like apps. Admins can require user confirmation for sensitive actions, such as sharing data or reading external files. A new AI Tools Addendum limits how long agents keep some Workspace data. Use above daily free allowances is billed from April 1, 2027. 4.9K views.",
-      "related": []
+      "related": [
+        "2026-12-07-interoperable-context-working-group-notion-openai-microsoft-nvidia"
+      ]
     },
     {
       "id": "2026-11-30-tanayj-forter-agent-order-share",
@@ -7138,7 +7152,8 @@
         "2026-11-09-opentable-190k-agent-covers-vs-uber-doordash",
         "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
         "2026-11-22-ernietedeschi-stripe-agentic-spend",
-        "2026-12-02-muse-charm-on-sale-299"
+        "2026-12-02-muse-charm-on-sale-299",
+        "2026-12-07-meta-muse-launches-in-eu"
       ],
       "added": "2026-12-02",
       "week": "2026-11-30",
@@ -7163,7 +7178,9 @@
         "2026-09-23-muse-charm-keychain-device",
         "2026-11-02-cyclon-ai-phone-yc-f26",
         "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
-        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030"
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030",
+        "2026-12-07-meta-muse-launches-in-eu",
+        "2026-12-07-siegler-third-times-a-muse-charm-ai-vs-iphone"
       ],
       "added": "2026-12-02",
       "week": "2026-11-30",
@@ -7228,7 +7245,7 @@
         "ai",
         "agentic workflows"
       ],
-      "score": 6.0,
+      "score": 6,
       "status": "curated",
       "blurb": "Angels also include Tuomas Artman (Linear), Dane Knecht (Cloudflare) and Bryan Kim. Aside 2.0 uses 30% less RAM, syncs chat history and memory across devices, and adds sub-profiles so agents can work in several accounts at once. Aside claims 89% on the Odysseys 2 browser agent benchmark, a new high. 62K views.",
       "take": "sunk cost fallacy for more investment, but maybe there's still a blind spot in agentic browsers niche",
@@ -7267,7 +7284,7 @@
         "agentic workflows",
         "cybersecurity"
       ],
-      "score": 5.0,
+      "score": 5,
       "status": "curated",
       "blurb": "In an interview clip, the privacy researcher says Muse runs in a confidential VM that Meta employees cannot see into. She warns that most personal agents keep user data and can build profiles of users, and says Instinct's practices did not look good when she reviewed them. 29K views.",
       "take": "the guys split users in individual VMs, and that's already cool, but not enough",
@@ -7287,7 +7304,7 @@
         "policy",
         "culture"
       ],
-      "score": 5.0,
+      "score": 5,
       "status": "curated",
       "blurb": "About 430,000 soap operas with sub-one-minute episodes launched in China in the first eight months of 2026. Polymarket separately reports 500,000 microdramas removed to fight addictive content, in a post with 4.5M views. The 55% token figure is a viral claim with no source. 26K views.",
       "take": "55%-of-tokens.",
@@ -7346,7 +7363,7 @@
         "ai",
         "ecosystem"
       ],
-      "score": 5.0,
+      "score": 5,
       "status": "curated",
       "blurb": "Part 1 of a Pollfish survey of 925 US adults, split into 500 Chrome, Edge and Safari users and 425 users of alternative browsers. 71% say their main browser lacks something: speed, ad blocking, a VPN or built-in AI. Privacy (27%) and speed (26%) top the reasons to switch. AI is a minor factor: 15% say their browser lacks built-in AI. 48% of Gen Z use more than one browser. Opera sells several browsers and published the report, and it does not disclose field dates or margins of error.",
       "related": []
@@ -7390,6 +7407,101 @@
       "blurb": "A one-line report with no source named and no detail on timing, fees or which agents would qualify. 138K views.",
       "take": "gossip, but where there's smoke..",
       "related": []
+    },
+    {
+      "id": "2026-12-07-interoperable-context-working-group-notion-openai-microsoft-nvidia",
+      "url": "https://x.com/ivanhzhao/status/2129992661776175355?s=20",
+      "title": "Notion, OpenAI, Microsoft, and Nvidia start an Interoperable Context working group: customer context should work across every model and agent",
+      "author": "Ivan Zhao (@ivanhzhao)",
+      "source": "X",
+      "posted": "2026-12-07",
+      "topics": [
+        "agentic workflows",
+        "ai",
+        "web dev"
+      ],
+      "score": 7.5,
+      "blurb": "Notion's CEO says customers' context belongs to customers and announces an open working group to make knowledge bases, skills, instructions, and documents portable between agents through common formats and protocols. Anthropic, Google, and Meta are not among the named collaborators. 41K views.",
+      "take": "no idea what Notion is doing here",
+      "related": [
+        "scoble-cognee-memory",
+        "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
+        "2026-11-19-claudedevs-code-mode",
+        "2026-11-30-davidpawlan-google-workspace-agent-rules"
+      ],
+      "added": "2026-12-07",
+      "week": "2026-12-07",
+      "status": "curated"
+    },
+    {
+      "id": "2026-12-07-meta-muse-launches-in-eu",
+      "url": "https://x.com/natlungfy/status/2130005000579658101?s=20",
+      "title": "Bloomberg: Meta brings its Muse AI assistant to the EU, extending the rivalry with OpenAI and Google outside the US",
+      "author": "Natalie Lung (@natlungfy)",
+      "source": "X",
+      "posted": "2026-12-07",
+      "topics": [
+        "agentic workflows",
+        "ai"
+      ],
+      "score": 7,
+      "blurb": "Meta is making Muse available to users in the European Union, per Bloomberg. The assistant has led consumer agent adoption in the US; an EU launch puts it under the bloc's platform and privacy rules and in front of a market where Siri AI is still unavailable on iPhone.",
+      "take": "Muse Charm still only ships to US and Canada",
+      "related": [
+        "2026-11-03-siri-ai-open-to-all-developers-app-intents",
+        "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030",
+        "2026-12-02-muse-charm-on-sale-299",
+        "2026-12-07-siegler-third-times-a-muse-charm-ai-vs-iphone"
+      ],
+      "added": "2026-12-07",
+      "week": "2026-12-07",
+      "status": "curated"
+    },
+    {
+      "id": "2026-12-07-siegler-third-times-a-muse-charm-ai-vs-iphone",
+      "url": "https://x.com/mgsiegler/status/2129999219939590370?s=20",
+      "title": "M.G. Siegler on Muse Charm: the goal is not an iPhone rival but a world where the iPhone matters less, 'what the web did to Windows, might AI do to Apple?'",
+      "author": "M.G. Siegler (@mgsiegler)",
+      "source": "X",
+      "posted": "2026-12-07",
+      "topics": [
+        "agentic workflows",
+        "innovation",
+        "ai"
+      ],
+      "score": 6,
+      "blurb": "In 'Third Time's a Muse Charm' on Spyglass, Siegler reads Meta's device as a third attempt at hardware that routes around the phone: an agent-first layer that slowly diminishes the handset's importance, the way the web reduced the weight of the desktop OS.",
+      "take": "great take, unlikely result while Apple still has a say on it",
+      "related": [
+        "2026-09-23-muse-charm-keychain-device",
+        "2026-11-02-cyclon-ai-phone-yc-f26",
+        "2026-11-09-chesky-muse-cloud-vm-browsing-workaround-not-platform",
+        "2026-12-02-muse-charm-on-sale-299",
+        "2026-12-07-meta-muse-launches-in-eu"
+      ],
+      "added": "2026-12-07",
+      "week": "2026-12-07",
+      "status": "curated"
+    },
+    {
+      "id": "2026-12-07-datologyai-100m-series-b-highway-billboard",
+      "url": "https://101ads.org/b/f38221fb/",
+      "title": "DatologyAI, a data-curation startup with a billboard on CA-84, is reported to have raised a $100M Series B at a $1B valuation",
+      "author": "101 Ads",
+      "source": "Web",
+      "posted": "2026-12-07",
+      "topics": [
+        "ai",
+        "innovation"
+      ],
+      "score": 4,
+      "blurb": "The 101 Ads billboard map marks DatologyAI's board ('Refine your data. Multiply your compute.') with a funding note: $100M Series B at a $1B valuation. The company curates training data so models reach the same quality with less compute; its last public round was a $46M Series A in 2024.",
+      "take": "well deserved funding round",
+      "related": [],
+      "added": "2026-12-07",
+      "week": "2026-12-07",
+      "status": "curated"
     }
   ]
 }
