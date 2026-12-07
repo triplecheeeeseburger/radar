@@ -71,7 +71,7 @@
       "tldr": "Slower Thanksgiving week, busy Black Friday. Stripe says **Black Friday** was the biggest day yet for agent spending, up 95% on the prior Friday and 99x its September level. Leopold Aschenbrenner's 167-page **Situational Awareness LP** letter argues for superintelligence by 2028; a Refine audit finds gaps in its logic and models. Dario Amodei calls chat a **temporary interface**, and Visa ships an **agent wallet** that verifies an agent with a card and pays it in a stablecoin. Search interest in **OpenClaw** has collapsed; institutionalized agents won for now. An uncensored Inkling 2 Mini now runs fast on M4 Macs."
     },
     "2026-11-30": {
-      "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February. Aside raises $6M and ships 2.0, and an Opera survey finds 36% of mainstream users have never switched browsers. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
+      "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Sam Altman says OpenAI also wants **capability caps** that rise only once safety is shown, and a faster move to post-quantum encryption. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February, and Apple reportedly explores an App Store for agents. Aside raises $6M and ships 2.0, and an Opera survey finds 36% of mainstream users have never switched browsers. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
     }
   },
   "entries": [
@@ -7349,6 +7349,46 @@
       "score": 5.0,
       "status": "curated",
       "blurb": "Part 1 of a Pollfish survey of 925 US adults, split into 500 Chrome, Edge and Safari users and 425 users of alternative browsers. 71% say their main browser lacks something: speed, ad blocking, a VPN or built-in AI. Privacy (27%) and speed (26%) top the reasons to switch. AI is a minor factor: 15% say their browser lacks built-in AI. 48% of Gen Z use more than one browser. Opera sells several browsers and published the report, and it does not disclose field dates or margins of error.",
+      "related": []
+    },
+    {
+      "id": "2026-12-06-boringbiz-altman-a16z-capability-caps",
+      "url": "https://x.com/BoringBiz_/status/2129689052505153813?s=20",
+      "title": "Sam Altman on the a16z podcast: OpenAI wants capability caps that rise only once safety is shown, and a faster move to post-quantum encryption",
+      "author": "Boring_Business (@BoringBiz_)",
+      "source": "X",
+      "added": "2026-12-06",
+      "posted": "2026-12-06",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "frontier models",
+        "policy"
+      ],
+      "score": 6.5,
+      "status": "curated",
+      "blurb": "A listener's notes from Altman's 45-minute talk with Ben Horowitz and Erik Torenberg. Altman says OpenAI now publishes its models' perplexity, proposes caps that rise only once safety is shown, and is talking to other labs about them. His confidence that full recursive self-improvement goes fine is 'not super high.' Models now write 250,000-page proofs and 10M+ lines of Lean in hours, so OpenAI joined seven companies calling for a faster move to post-quantum encryption. Agent swarms with no central control are a new scaling law. Notes are the poster's, not a transcript.",
+      "take": "inferences",
+      "related": []
+    },
+    {
+      "id": "2026-12-06-polymarket-apple-agent-app-store",
+      "url": "https://x.com/Polymarket/status/2129635949101613478",
+      "title": "Report: Apple is exploring a dedicated App Store for AI agents",
+      "author": "Polymarket (@Polymarket)",
+      "source": "X",
+      "added": "2026-12-06",
+      "posted": "2026-12-06",
+      "week": "2026-11-30",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "A one-line report with no source named and no detail on timing, fees or which agents would qualify. 138K views.",
+      "take": "gossip, but where there's smoke..",
       "related": []
     }
   ]
