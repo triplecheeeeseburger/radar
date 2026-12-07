@@ -6109,7 +6109,8 @@
         "2026-10-10-lessin-agentic-commerce-doom-loop",
         "2026-10-28-instinct-shop-pay-checkout-anywhere",
         "2026-11-05-uber-only-4-rides-booked-by-ai-agents-halloween-week",
-        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030"
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030",
+        "2026-12-07-kaziukenas-acp-dead-dot-uses-google-ucp"
       ]
     },
     {
@@ -6680,7 +6681,8 @@
       "take": "More than half of consumers who make one agentic purchase come back to make at least a second, typically in the same spending category.",
       "related": [
         "2026-11-21-davidpawlan-shopify-promoted-placements",
-        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030"
+        "2026-12-02-evercore-mahaney-muse-45b-revenue-2030",
+        "2026-12-07-kaziukenas-acp-dead-dot-uses-google-ucp"
       ]
     },
     {
@@ -6992,7 +6994,9 @@
       "score": 5.5,
       "status": "curated",
       "blurb": "Fraud-prevention firm Forter's split of agent-placed orders over the week of Black Friday. A merchant replies that ChatGPT sends more shoppers to its site, so the figures likely count only orders the agent completes end to end. 65K views.",
-      "related": []
+      "related": [
+        "2026-12-07-kaziukenas-acp-dead-dot-uses-google-ucp"
+      ]
     },
     {
       "id": "2026-11-30-openrouter-google-passes-anthropic-spend",
@@ -7427,7 +7431,8 @@
         "scoble-cognee-memory",
         "2026-11-05-quest-personal-agent-profiler-memory-phone-use",
         "2026-11-19-claudedevs-code-mode",
-        "2026-11-30-davidpawlan-google-workspace-agent-rules"
+        "2026-11-30-davidpawlan-google-workspace-agent-rules",
+        "2026-12-07-kaziukenas-acp-dead-dot-uses-google-ucp"
       ],
       "added": "2026-12-07",
       "week": "2026-12-07",
@@ -7502,6 +7507,31 @@
       "added": "2026-12-07",
       "week": "2026-12-07",
       "status": "curated"
+    },
+    {
+      "id": "2026-12-07-kaziukenas-acp-dead-dot-uses-google-ucp",
+      "url": "https://x.com/juokaz/status/2129951740523130982?s=20",
+      "title": "Juozas Kaziukenas: OpenAI's Agentic Commerce Protocol 'is now dead', its Dot agent now checks out through Google's UCP instead",
+      "author": "Juozas Kaziukenas (@juokaz)",
+      "source": "X",
+      "added": "2026-12-07",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "agentic workflows",
+        "ai",
+        "web dev"
+      ],
+      "score": 6.5,
+      "status": "curated",
+      "blurb": "The ecommerce analyst notes ChatGPT was first to market with ACP, and shows a Dot session starting a Ridge wallet checkout over UCP, then handing the user a link to finish on the merchant's site, with no order placed. The 'dead' verdict is his reading; OpenAI has not announced a retirement. 1.4K views.",
+      "take": "protocols are still shifting sand",
+      "related": [
+        "2026-11-09-opentable-190k-agent-covers-vs-uber-doordash",
+        "2026-11-22-ernietedeschi-stripe-agentic-spend",
+        "2026-11-30-tanayj-forter-agent-order-share",
+        "2026-12-07-interoperable-context-working-group-notion-openai-microsoft-nvidia"
+      ]
     }
   ]
 }
