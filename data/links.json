@@ -74,7 +74,7 @@
       "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Sam Altman says OpenAI also wants **capability caps** that rise only once safety is shown, and a faster move to post-quantum encryption. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February, and Apple reportedly explores an App Store for agents. Aside raises $6M and ships 2.0, and an Opera survey finds 36% of mainstream users have never switched browsers. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
     },
     "2026-12-07": {
-      "tldr": "Notion, OpenAI, Microsoft, and Nvidia start an **Interoperable Context** working group to make customer context portable across models and agents. Meta brings **Muse** to the EU, while M.G. Siegler argues the Muse Charm aims to make the iPhone matter less, not to replace it. DatologyAI is reported at a $1B valuation."
+      "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls and chats up 5x in a month, and Meta brings **Muse** to the EU. Shopify's **Catalog** hands products to agents directly. Instinct's founder says assistants can't run on ads. M.G. Siegler reads the Muse Charm as a play to make the iPhone matter less. And DatologyAI is reported at $1B."
     }
   },
   "entries": [
@@ -7532,6 +7532,205 @@
         "2026-11-30-tanayj-forter-agent-order-share",
         "2026-12-07-interoperable-context-working-group-notion-openai-microsoft-nvidia"
       ]
+    },
+    {
+      "id": "2026-12-08-firstadopter-morgan-stanley-agent-adoption",
+      "url": "https://x.com/firstadopter/status/2129964885287031221?s=20",
+      "title": "Morgan Stanley: 22% of consumers used a personal or always-on AI agent in the past month, led by middle-income users",
+      "author": "tae kim (@firstadopter)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 6.0,
+      "status": "curated",
+      "blurb": "Adoption skews young but not rich: 26% of middle-income consumers report use, against 22% of lower-income and 19% of upper-income. Morgan Stanley says people use agents mostly early in shopping: researching products, finding ideas, comparing and tracking prices. 14K views.",
+      "take": "22% used a personal agent last month. middle income leads",
+      "related": []
+    },
+    {
+      "id": "2026-12-08-thejessezhang-decagon-agent-calls-5x",
+      "url": "https://x.com/thejessezhang/status/2130007097060491711?s=20",
+      "title": "Decagon: calls and chats from personal agents like Muse and Instinct are up 5x in a month",
+      "author": "Jesse Zhang (@thejessezhang)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 6.0,
+      "status": "curated",
+      "blurb": "Decagon's CEO says agent traffic is still a small share of the customer conversations it handles, but growing fast. Authentication and authorization cause the most friction, which Decagon pitches its Personal Agent Gateway to solve. 16K views.",
+      "take": "Agent calls up 5x in a month. Auth still the bottleneck.",
+      "related": []
+    },
+    {
+      "id": "2026-12-08-omooretweets-shopify-catalog-agents",
+      "url": "https://x.com/omooretweets/status/2130055092103700841?s=20",
+      "title": "a16z's Olivia Moore: Shopify now has an agentic orders dashboard, and Catalog serves merchants' products to LLMs automatically",
+      "author": "Olivia Moore (@omooretweets)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "She had an agent build a Shopify store and ran it through the ChatGPT and Claude connectors. Shopify's dashboard breaks down orders by AI platform and lets merchants test how their products rank. Catalog, which Shopify relaunched as 'the world's products, in one index', puts products in front of agents without per-agent integration. 15K views.",
+      "take": "they're building the plumbing while everyone else wastes time debating",
+      "related": []
+    },
+    {
+      "id": "2026-12-08-siddesh239-instinct-no-ads",
+      "url": "https://x.com/siddesh_239/status/2130230308285071534",
+      "title": "Instinct founder Noah Shinn: AI assistants can't run on ads, because the agent makes the choice for you",
+      "author": "Siddesh Choudhary (@siddesh_239)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-08",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "A clip from a Shinn interview: search ads work because the user still picks, but an agent that books a pricier flight because an airline paid will lose the user's trust. 1.4K views.",
+      "take": "Shopify pays agents for placement. Instinct says ads kill trust. Damn...",
+      "related": []
+    },
+    {
+      "id": "2026-12-08-philipqiu5-agentic-commerce-product-sense",
+      "url": "https://x.com/PhilipQiu5/status/2130089724874485936?s=20",
+      "title": "Philip Qiu: the bigger risk to agentic commerce is poor product execution, not missing demand",
+      "author": "Philip Qiu (@PhilipQiu5)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "agentic workflows"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "Replying to Alfred Lin, he argues builders over-optimize for fully autonomous buying before semi-autonomous use is common, ignore conversion rate as the key metric, and blame trust when basic agent product discovery still fails simple tests. 3.4K views.",
+      "take": "agentic commerce needs product sense more than protocols",
+      "related": []
+    },
+    {
+      "id": "2026-12-08-kevinwdavid-blank-canvas-problem",
+      "url": "https://x.com/kevinwdavid/status/2130354290715992234",
+      "title": "Kevin William David on consumer agents' 'blank canvas problem': most people don't know what to ask for",
+      "author": "Kevin William David (@kevinwdavid)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-08",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "culture"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "After trying Wabi, Instinct, Wajo, Manus and Quest, he argues most AI products assume users arrive with intent. YouTube, Pinterest, Spotify and TikTok succeed by creating intent through discovery, and consumer agents should give people a starting point. 3.7K views.",
+      "take": "I think there's a lot of truth in here about changing how we think about things fully",
+      "related": [
+        "2026-12-08-sherryyanjiang-three-paradigms"
+      ]
+    },
+    {
+      "id": "2026-12-08-camtheclarinet-project-malum-macos-pi",
+      "url": "https://x.com/camtheclarinet/status/2130188036940165432?s=20",
+      "title": "Project Malum runs macOS bare metal on a Raspberry Pi 5, with Metal acceleration on the Pi's GPU",
+      "author": "Cameron Payne (@camtheclarinet)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "innovation",
+        "culture"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "Native ARM64 execution, hardware-accelerated Metal on the Broadcom VideoCore VII, Gigabit Ethernet and a full Aqua desktop, with no VM or remote desktop. The code is on GitHub. Apple's license allows macOS only on Apple hardware. 64K views.",
+      "take": "macOS, bare metal, on a Raspberry Pi 5.",
+      "related": []
+    },
+    {
+      "id": "2026-12-08-sherryyanjiang-three-paradigms",
+      "url": "https://x.com/SherryYanJiang/status/2130141566643622054?s=20",
+      "title": "Sherry Jiang: AI-native products will converge on workspaces, conversation and AI-curated feeds, and feeds are underexplored",
+      "author": "Sherry Jiang (@SherryYanJiang)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "culture"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "The Peek founder splits users three ways: those who want control over complex work (workspaces), those who want answers on demand (chat), and those who want outcomes without directing the work (feeds). 9.7K views.",
+      "take": "who's looking at feeds?",
+      "related": [
+        "2026-12-08-kevinwdavid-blank-canvas-problem"
+      ]
+    },
+    {
+      "id": "2026-12-08-brettkrieger-peter-beck-orbital-datacenters",
+      "url": "https://x.com/BrettKrieger12/status/2130038824365371681?s=20",
+      "title": "Rocket Lab CEO Peter Beck: there will be many orbital data centers, but 'not all compute is going to space'",
+      "author": "Brett Krieger (@BrettKrieger12)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "infrastructure"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "Speaking on TBPN, Beck expects orbital and ground data centers to grow side by side. It follows Deutsche Bank notes that Rocket Lab has talked with hyperscalers about orbital compute. 12K views.",
+      "take": "Not all compute is going to space",
+      "related": []
+    },
+    {
+      "id": "2026-12-08-sherryyanjiang-no-builders",
+      "url": "https://x.com/SherryYanJiang/status/2130204229486977342?s=20",
+      "title": "Sherry Jiang: consumer AI hasn't reached the mass market because people want personalized intelligence without building their own systems",
+      "author": "Sherry Jiang (@SherryYanJiang)",
+      "source": "X",
+      "added": "2026-12-08",
+      "posted": "2026-12-07",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "culture"
+      ],
+      "score": 3.5,
+      "status": "curated",
+      "blurb": "A one-line thesis. The top reply puts it as wanting Jarvis without having to be Tony Stark. 20K views.",
+      "take": "people want the outcome, not the setup",
+      "related": []
     }
   ]
 }
