@@ -74,7 +74,7 @@
       "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Sam Altman says OpenAI also wants **capability caps** that rise only once safety is shown, and a faster move to post-quantum encryption. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February, and Apple reportedly explores an App Store for agents. Aside raises $6M and ships 2.0, and an Opera survey finds 36% of mainstream users have never switched browsers. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
     },
     "2026-12-07": {
-      "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. And DatologyAI is reported at $1B."
+      "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. And DatologyAI is reported at $1B."
     }
   },
   "entries": [
@@ -8001,6 +8001,26 @@
         "2026-12-08-sherryyanjiang-three-paradigms",
         "2026-12-08-kevinwdavid-blank-canvas-problem"
       ]
+    },
+    {
+      "id": "2026-12-10-alexandrwang-muse-norway",
+      "url": "https://x.com/alexandr_wang/status/2131079991219859519",
+      "title": "Muse launches in Norway",
+      "author": "Alexandr Wang (@alexandr_wang)",
+      "source": "X",
+      "added": "2026-12-10",
+      "posted": "2026-12-10",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "Meta's chief AI officer announces Muse is live in Norway, days after Bloomberg reported the EU launch. Norway is outside the EU. 31K views.",
+      "take": "Norway gets Muse too. The Charm still ships only to the US and Canada.",
+      "related": []
     }
   ]
 }
