@@ -8021,6 +8021,29 @@
       "blurb": "Meta's chief AI officer announces Muse is live in Norway, days after Bloomberg reported the EU launch. Norway is outside the EU. 31K views.",
       "take": "Norway gets Muse too. The Charm still ships only to the US and Canada.",
       "related": []
+    },
+    {
+      "id": "2026-12-10-tonysimons-qwen4-iphone-tensorfold",
+      "url": "https://x.com/tonysimons/status/2131086159543701808?s=20",
+      "title": "Qwen4 35B runs offline on an 8GB iPhone in airplane mode, fast enough for voice chat, using TensorFold",
+      "author": "Tony Simons (@tonysimons)",
+      "source": "X",
+      "added": "2026-12-10",
+      "posted": "2026-12-10",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "open models",
+        "innovation"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "Developer Petrus Pennanen's TensorFold streams the model's experts from storage, about 47GB of files, so a phone with 8GB of RAM can run it with no server. His unedited video shows a voice conversation fully offline. It is a developer preview, and he is releasing the source. 23K views.",
+      "take": "this is insane",
+      "related": [
+        "2026-12-10-ollama-16gb-local-ai",
+        "2026-12-10-bencongyyds-qwen4-uncensored-downloads"
+      ]
     }
   ]
 }
