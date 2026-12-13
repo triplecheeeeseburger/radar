@@ -74,7 +74,7 @@
       "tldr": "Dario Amodei's **Pace the Frontier, Part 2** asks for a legal waiting period before a model can help build its successor, and says Anthropic delayed its next pretraining run by at least six weeks. Sam Altman says OpenAI also wants **capability caps** that rise only once safety is shown, and a faster move to post-quantum encryption. Amazon releases **Ergo**, a 1.1 trillion-parameter open-weight model for coding and agents, pitched as an American alternative to Chinese open models. **Muse** dominates agent news: Forter puts it at 53% of agent orders, Meta sells the $299 **Muse Charm**, and estimates put it at about 9M daily users with 15–20% 30-day retention and about $1 a day per user to run. Google will route Workspace agents through its own **MCP servers** from February, and Apple reportedly explores an App Store for agents. Aside raises $6M and ships 2.0, and an Opera survey finds 36% of mainstream users have never switched browsers. OpenRouter users spent more on Google models than Anthropic's for the first time this year. China pulls hundreds of thousands of AI microdramas. Delaware's **AI-run company** bill goes to lawmakers in January."
     },
     "2026-12-07": {
-      "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. And DatologyAI is reported at $1B."
+      "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. Anthropic publishes what 490,074 people told it they want from AI. And DatologyAI is reported at $1B."
     }
   },
   "entries": [
@@ -8044,6 +8044,65 @@
         "2026-12-10-ollama-16gb-local-ai",
         "2026-12-10-bencongyyds-qwen4-uncensored-downloads"
       ]
+    },
+    {
+      "id": "2026-12-13-anthropic-your-thoughts-on-ai",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "title": "Anthropic publishes results from interviews with 490,074 people about what they want from AI",
+      "author": "Anthropic",
+      "source": "Web",
+      "added": "2026-12-13",
+      "posted": "2026-12-13",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "culture"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "The October 2026 interviews covered work, friendships, the arts, education and government, and asked what Anthropic should do differently. 87,098 participants made their full interviews public, and the data can be downloaded. The page does not detail sampling, interview format or incentives.",
+      "take": "is this Marlboro surveys?",
+      "related": []
+    },
+    {
+      "id": "2026-12-13-ichirowo-deftory-lab-hub",
+      "url": "https://x.com/ichirowo/status/2131689478272250051?s=20",
+      "title": "deftory Lab Hub lets an AI drive real lab gear: it reads the schematic, writes and flashes firmware, measures and fixes the circuit",
+      "author": "イチロヲ (@ichirowo)",
+      "source": "X",
+      "added": "2026-12-13",
+      "posted": "2026-12-12",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "innovation"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "Connect an oscilloscope, power supply, multimeter, logic analyzer and programmer, and the hub runs the loop with Claude, ChatGPT, DeepSeek or Gemini. It has four electrically isolated USB 2.0 ports, a 27-pin IO header (UART, SPI, I2C, GPIO) and a magnetic swap-out keyboard. About $500, with discounts for co-developers. The poster notes Keyence sold a similar concept at roughly 100x the price. 28K views.",
+      "take": "more dedicated agentic computers",
+      "related": []
+    },
+    {
+      "id": "2026-12-13-martinvars-offline-survival-drive-prompt",
+      "url": "https://x.com/martinvars/status/2131450091818946848?s=20",
+      "title": "Martin Varsavsky shares an agent prompt to build a 2TB offline survival knowledge drive, with Wikipedia, medical guides, maps and local AI models",
+      "author": "Martin Varsavsky (@martinvars)",
+      "source": "X",
+      "added": "2026-12-13",
+      "posted": "2026-12-11",
+      "week": "2026-12-07",
+      "topics": [
+        "ai",
+        "open models",
+        "agentic workflows"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "The prompt has an agent fill an external drive with about 800GB of Kiwix archives (Wikipedia, Stack Overflow, Gutenberg, medical and repair guides), about 100GB of OpenStreetMap data and about 220GB of open models, from Llama and Qwen to MedGemma and Whisper. It uses resumable downloads, verifies checksums and logs failures. 24K views.",
+      "take": "alarmist, but good suggestions",
+      "related": []
     }
   ]
 }
