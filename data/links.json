@@ -77,7 +77,7 @@
       "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. Anthropic publishes what 490,074 people told it they want from AI. And DatologyAI is reported at $1B."
     },
     "2026-12-14": {
-      "tldr": "South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Nobody has a working business model for personal agents yet. They burn compute, and when one buys the wrong thing, it's not clear who pays."
+      "tldr": "South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Nobody has a working business model for personal agents yet. They burn compute, and when one buys the wrong thing, it's not clear who pays. An open-source project reconstructs MacBook typing from **motion sensors** alone. Every finds Dia a better browser than AI assistant, and European founders and VCs form their own lobby."
     }
   },
   "entries": [
@@ -8230,6 +8230,62 @@
       "status": "curated",
       "blurb": "A one-line post. Replies push back with LangChain builds from 2023, which, one admits, never worked reliably in production. 43K views.",
       "take": "Everyone's a junior at this.",
+      "related": []
+    },
+    {
+      "id": "2026-12-16-snggle-keytremor-macbook-motion-sensors",
+      "url": "https://x.com/snggle_/status/2132789617275404388",
+      "title": "KeyTremor: an open-source project reconstructs MacBook typing from the accelerometer and gyroscope, with no permissions needed",
+      "author": "SNGGLE (@snggle_)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "cybersecurity"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "The poster says M2 to M6 MacBooks let any local app read motion sensors at about 800 Hz with no prompt, and that KeyTremor predicts 87.9% of keystrokes from that data alone. An earlier project, BRUTUS, reportedly reached 94% and was disclosed to Apple nine months ago without a fix. Phones have had the same issue since 2011. The figures are the projects' own, and the account promotes GrapheneOS. 21K views.",
+      "take": "Mac Motion sensors are a side channel. Use passkeys.",
+      "related": []
+    },
+    {
+      "id": "2026-12-16-every-dia-vibe-check",
+      "url": "https://x.com/every/status/2132911821342585187",
+      "title": "Every's vibe check on Dia's major update: the best-designed browser it has tried, but the AI isn't worth paying for yet",
+      "author": "Every (@every)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "browsers",
+        "ai"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "Every got early access and calls the update promising but buggy, with a lot to relearn. CEO Josh Miller told them: 'If you like Codex, then you are not who this is for.' The review is titled 'Dia Makes a Better Browser Than an AI Assistant.' A reply asks whether it was sponsored. 6K views.",
+      "take": "Better browser than AI assistant.",
+      "related": []
+    },
+    {
+      "id": "2026-12-16-etnshow-startups-for-europe",
+      "url": "https://x.com/etnshow/status/2132766960874078540",
+      "title": "European founders and VCs including Atomico and EQT launch 'Startups for Europe' to lobby on startup policy",
+      "author": "etn. (@etnshow)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "policy",
+        "ecosystem"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "Per Bloomberg, the new group aims to give European startups a direct voice on policy. 20K views.",
+      "take": "Europe's startups finally get a lobby.",
       "related": []
     }
   ]
