@@ -75,6 +75,9 @@
     },
     "2026-12-07": {
       "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. Anthropic publishes what 490,074 people told it they want from AI. And DatologyAI is reported at $1B."
+    },
+    "2026-12-14": {
+      "tldr": "South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Nobody has a working business model for personal agents yet. They burn compute, and when one buys the wrong thing, it's not clear who pays."
     }
   },
   "entries": [
@@ -8102,6 +8105,131 @@
       "status": "curated",
       "blurb": "The prompt has an agent fill an external drive with about 800GB of Kiwix archives (Wikipedia, Stack Overflow, Gutenberg, medical and repair guides), about 100GB of OpenStreetMap data and about 220GB of open models, from Llama and Qwen to MedGemma and Whisper. It uses resumable downloads, verifies checksums and logs failures. 24K views.",
       "take": "alarmist, but good suggestions",
+      "related": []
+    },
+    {
+      "id": "2026-12-15-unusualwhales-south-korea-free-agents",
+      "url": "https://x.com/unusual_whales/status/2132516213628584143?s=20",
+      "title": "South Korea starts giving all 52 million citizens a free, government-subsidized AI agent",
+      "author": "unusual_whales (@unusual_whales)",
+      "source": "X",
+      "added": "2026-12-15",
+      "posted": "2026-12-14",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "policy"
+      ],
+      "score": 7.0,
+      "status": "curated",
+      "blurb": "The 'AI for All' service brings together 51 companies and works by phone, text, TV and KakaoTalk. Seoul announced the plan in September: agents that handle reservations, payments and public services, built mostly on domestic models to cut reliance on foreign AI. The poster says it launches December 15 and is subsidized through 2030. 1.8M views.",
+      "take": "I don't dislike this idea",
+      "related": []
+    },
+    {
+      "id": "2026-12-15-markgurman-openai-skydive",
+      "url": "https://x.com/markgurman/status/2132553237920162272?s=20",
+      "title": "OpenAI launches Skydive: control your Mac by voice at human speed or faster, which Altman calls the next input paradigm after multi-touch",
+      "author": "Mark Gurman (@markgurman)",
+      "source": "X",
+      "added": "2026-12-15",
+      "posted": "2026-12-14",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows"
+      ],
+      "score": 7.0,
+      "status": "curated",
+      "blurb": "Per Bloomberg, Skydive lets users tell ChatGPT what to do by voice or text and watch it operate the computer. It is rolling out in the ChatGPT desktop app for macOS to Pro users, outside the EEA and UK. Gurman calls it one of the most impressive features he has seen. 193K views.",
+      "take": "Amazing, but no thanks",
+      "related": [
+        "2026-12-15-joshuatopolsky-skydive-trust"
+      ]
+    },
+    {
+      "id": "2026-12-15-joshuatopolsky-skydive-trust",
+      "url": "https://x.com/joshuatopolsky/status/2132564207459532918?s=20",
+      "title": "Joshua Topolsky on Skydive: beta-testing an OpenAI product with total access to your computer is 'inviting a nightmare'",
+      "author": "Joshua Topolsky (@joshuatopolsky)",
+      "source": "X",
+      "added": "2026-12-15",
+      "posted": "2026-12-14",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "cybersecurity"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "He expects some product to earn enough trust for full computer control to make sense, but not this one, not yet. 16K views.",
+      "take": "Amazing, but no thanks",
+      "related": [
+        "2026-12-15-markgurman-openai-skydive"
+      ]
+    },
+    {
+      "id": "2026-12-15-vigstar1-agent-business-models",
+      "url": "https://x.com/vigstar1/status/2132548543957348554?s=20",
+      "title": "Vignesh Sreedhar: none of the personal agents' business models are sustainable yet, from take rates and affiliate fees to interchange and ads",
+      "author": "vignesh sreedhar (@vigstar1)",
+      "source": "X",
+      "added": "2026-12-15",
+      "posted": "2026-12-14",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "A 20-minute essay on how Muse, Instinct and Grok Bot could make money. It collects the figures: over 10M Muse setups in about six weeks, Instinct near $1B in annual transactions, Grok Bot at 800,000 paid weekly users in October, and about $1 per daily user per day to run Muse. Costs are falling fast, about 10x every three months at Instinct per its founder, but cheaper compute only makes 'free' easier to keep.",
+      "take": "Who pays?",
+      "related": []
+    },
+    {
+      "id": "2026-12-15-kalanovska-agent-mistake-liability",
+      "url": "https://www.gadgetreview.com/?p=431241",
+      "title": "Sophia Kalanovska: when an agent makes a costly mistake, nobody has decided who pays, and banks are pushing it onto customers",
+      "author": "Sophia Kalanovska (Redberry)",
+      "source": "LinkedIn",
+      "added": "2026-12-15",
+      "posted": "2026-12-14",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "The insurance-tech founder starts from a reported Muse incident in which the agent moved a Meta tester's dog insurance from $200 to $888 a month. Three companies sit in such a transaction: the agent maker, the payment provider and the seller. She says Citi recently joined JPMorgan and Bank of America in making customers responsible for purchases by AI agents they authorize. She expects people to choose payment providers that cover agent mistakes.",
+      "take": "Who's liable?",
+      "related": [
+        "2026-12-15-vigstar1-agent-business-models"
+      ]
+    },
+    {
+      "id": "2026-12-15-yifever-agent-orchestration-experience",
+      "url": "https://x.com/yifever/status/2132648120517546363?s=20",
+      "title": "'No one has more than 1 year of experience doing agent orchestration'",
+      "author": "yifei (@yifever)",
+      "source": "X",
+      "added": "2026-12-15",
+      "posted": "2026-12-14",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "culture"
+      ],
+      "score": 3.0,
+      "status": "curated",
+      "blurb": "A one-line post. Replies push back with LangChain builds from 2023, which, one admits, never worked reliably in production. 43K views.",
+      "take": "Everyone's a junior at this.",
       "related": []
     }
   ]
