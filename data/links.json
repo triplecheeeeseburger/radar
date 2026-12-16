@@ -77,7 +77,7 @@
       "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. Anthropic publishes what 490,074 people told it they want from AI. And DatologyAI is reported at $1B."
     },
     "2026-12-14": {
-      "tldr": "South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Nobody has a working business model for personal agents yet. They burn compute, and when one buys the wrong thing, it's not clear who pays. An open-source project reconstructs MacBook typing from **motion sensors** alone. Every finds Dia a better browser than AI assistant, and European founders and VCs form their own lobby."
+      "tldr": "South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**, which would require ID to download foreign open models. Nobody has a working business model for personal agents yet. They burn compute, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**. Browsers shuffle: Dia goes paid, Arc shuts down in a week, and indie Cra launches as a replacement. An open-source project reconstructs MacBook typing from **motion sensors** alone, and European founders and VCs form their own lobby."
     }
   },
   "entries": [
@@ -8286,6 +8286,167 @@
       "status": "curated",
       "blurb": "Per Bloomberg, the new group aims to give European startups a direct voice on policy. 20K views.",
       "take": "Europe's startups finally get a lobby.",
+      "related": []
+    },
+    {
+      "id": "2026-12-16-ns123abc-trace-act-open-letter",
+      "url": "https://x.com/ns123abc/status/2133235678435484051?s=20",
+      "title": "Jeff Dean, Yann LeCun, Andrew Ng, Hugging Face and 1,719 academics sign against the TRACE Act, which would require ID to download foreign open-weight models",
+      "author": "NIK (@ns123abc)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-16",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "open models",
+        "policy"
+      ],
+      "score": 6.5,
+      "status": "curated",
+      "blurb": "Per the poster, H.R. 11301 would require name, affiliation, verified email, phone and IP logging to download foreign open-weight models and any US fine-tune derived from them, including over CLI and API, plus government ID to upload. Fines are $50,000 per violation for platforms and $10,000 for false user information. Signers also include a16z, Unsloth, DHH, George Hotz and Nvidia VPs. Jeff Dean confirmed he signed. The poster says OpenAI and Anthropic have stayed silent. 42K views.",
+      "take": "The open-model crowd shows up. Good.",
+      "related": []
+    },
+    {
+      "id": "2026-12-16-omooretweets-sweetgreen-muse",
+      "url": "https://x.com/omooretweets/status/2132929617329836388?s=20",
+      "title": "Sweetgreen becomes the first restaurant to integrate with Muse",
+      "author": "Olivia Moore (@omooretweets)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "Sweetgreen CEO Jonathan Neman says agentic commerce will change how people find and order food. a16z's Olivia Moore expects consumers to want the products they like in every channel, agents included. 5.9K views.",
+      "take": "I'd focus on new standards like WebMCP instead of these p2p deals, but it's Meta money so sure",
+      "related": []
+    },
+    {
+      "id": "2026-12-16-reinotion-dia-paid-arc-shutdown",
+      "url": "https://x.com/rei_notion/status/2133025378507874622?s=20",
+      "title": "Dia moves to a paid plan, and Arc shuts down in a week",
+      "author": "Rei (@rei_notion)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "browsers"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "A Japanese productivity creator flags both changes from The Browser Company and links a video on five Arc replacements. 18K views.",
+      "take": "opportunity",
+      "related": [
+        "2026-12-16-joshm-dia-splits",
+        "2026-12-16-adityasinghi5-cra-arc-alternative"
+      ]
+    },
+    {
+      "id": "2026-12-16-joshm-dia-splits",
+      "url": "https://x.com/joshm/status/2133016558259851704",
+      "title": "The Browser Company ships its end-of-year Dia release, built around a powered-up Splits view",
+      "author": "Josh Miller (@joshm)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "browsers",
+        "ai"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "The CEO calls Splits his favorite Arc and Dia feature and says the team reworked it to help users get into flow faster. The top reply: 'I just wanna open websites, I don't need AI in my browser.' 74K views.",
+      "take": "very cool UI",
+      "related": [
+        "2026-12-16-verge-dia-split-screen"
+      ]
+    },
+    {
+      "id": "2026-12-16-verge-dia-split-screen",
+      "url": "https://x.com/verge/status/2132861239575613491?s=20",
+      "title": "The Verge: Dia goes all in on the split screen, trying to make AI part of browsing instead of a chatbot in your face",
+      "author": "The Verge (@verge)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "browsers",
+        "ai"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "The Verge's write-up of the release frames it as The Browser Company looking for ways to work AI into normal browsing. 51K views.",
+      "take": "good angle, but \"trying\" is not good enough",
+      "related": [
+        "2026-12-16-joshm-dia-splits"
+      ]
+    },
+    {
+      "id": "2026-12-16-juokaz-retailers-llm-visibility",
+      "url": "https://x.com/juokaz/status/2133124550686589247?s=20",
+      "title": "Juozas Kaziukėnas: most retailers measure agentic commerce by whether they show up in ChatGPT answers, not by whether agents place orders",
+      "author": "Juozas Kaziukėnas (@juokaz)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-16",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "He quotes Stitch Fix saying it tracks its position in LLM answers against competitors and feels good about it. A reply notes that when chatbots were sent clothes shopping, only about 1 in 3 links led to something buyable in the right size.",
+      "take": "so LLM optimization and hoping WebMCP and other agent enhancements won't matter",
+      "related": []
+    },
+    {
+      "id": "2026-12-16-adityasinghi5-cra-arc-alternative",
+      "url": "https://x.com/AdityaSinghi5/status/2133131462413308150?s=20",
+      "title": "Cra 1.0, an indie Arc replacement, launches free as Arc shuts down",
+      "author": "Aditya (@AdityaSinghi5)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-16",
+      "week": "2026-12-14",
+      "topics": [
+        "browsers"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "Victor Kildahl started building Cra in October to keep the Arc features he didn't want to lose: Spaces with profiles, pinned tabs, self-tidying Today tabs and Peek. A user calls it the best Arc alternative so far and says it uses far less memory than Arc.",
+      "take": "oook",
+      "related": []
+    },
+    {
+      "id": "2026-12-16-geeraerte-mistral-sf-billboards",
+      "url": "https://x.com/GeeraertE/status/2133009199768519013?s=20",
+      "title": "'Mistral is the only open-source model allowed to promote in SF'",
+      "author": "Emile (@GeeraertE)",
+      "source": "X",
+      "added": "2026-12-16",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "open models",
+        "culture"
+      ],
+      "score": 3.0,
+      "status": "curated",
+      "blurb": "A joke post about Mistral advertising in San Francisco. Replies point to Inkling, Ergo and Beam as other open models with SF ads. 3.5K views.",
+      "take": "Mistral survives in the US",
       "related": []
     }
   ]
