@@ -77,7 +77,7 @@
       "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. Anthropic publishes what 490,074 people told it they want from AI. And DatologyAI is reported at $1B."
     },
     "2026-12-14": {
-      "tldr": "Dia is getting pummeled for the recent agentic integrations. Users want a browser that browses by default, Dia went paid, and Arc shuts down in a week while indie Cra steps in. South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**. Nobody has a working business model for personal agents yet, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**, and a French reviewer sends back his Muse Charm. a16z predicts agents will hire and pay other agents in 2027. An open-source project reconstructs MacBook typing from **motion sensors** alone."
+      "tldr": "Dia is getting pummeled for the recent agentic integrations. Users want a browser that browses by default, Dia went paid, and Arc shuts down in a week while indie Cra steps in. South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**, and Mistral drops two open models as torrent links. Nobody has a working business model for personal agents yet, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**, Meta pays $25 toward first Walmart orders through it, and a French reviewer sends back his Muse Charm. a16z predicts agents will hire and pay other agents in 2027. An open-source project reconstructs MacBook typing from **motion sensors** alone."
     }
   },
   "entries": [
@@ -8550,6 +8550,70 @@
       "status": "curated",
       "blurb": "Participants give their exact usual lunch order and report whether it arrived correctly. 13.6K views.",
       "take": "agentic orders experiments in SF",
+      "related": []
+    },
+    {
+      "id": "2026-12-17-kimmonismus-mistral-nemochonk-torrents",
+      "url": "https://x.com/kimmonismus/status/2133586065122275461?s=20",
+      "title": "Mistral drops two open models as torrent magnet links: NemoChonk Nano (95B, 7B active) and NemoChonk Flash (422B, 24B active)",
+      "author": "Chubby (@kimmonismus)",
+      "source": "X",
+      "added": "2026-12-17",
+      "posted": "2026-12-17",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "open models"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "Both ship in MXFP4, so the smaller model could run on a high-end laptop. Mistral posted only the magnet links, with no announcement and no benchmarks yet. 49K views.",
+      "take": "Magnet links, no benchmarks, no KYC.",
+      "related": [
+        "2026-12-16-geeraerte-mistral-sf-billboards",
+        "2026-12-16-ns123abc-trace-act-open-letter"
+      ]
+    },
+    {
+      "id": "2026-12-17-juokaz-meta-walmart-muse-discount",
+      "url": "https://x.com/juokaz/status/2133593089109561405?s=20",
+      "title": "Meta funds $25 off a first Walmart order of $100+ placed through Muse to kickstart agent shopping",
+      "author": "Juozas Kaziukėnas (@juokaz)",
+      "source": "X",
+      "added": "2026-12-17",
+      "posted": "2026-12-17",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "ecosystem"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "Per the terms, Meta applies the code. It is single use, US only, excludes items such as alcohol, gift cards and electronics, and ends December 21 at 11:59 pm PT or while supplies last. A reply says the reader is still wary of any agent buying with their card. 4.2K views.",
+      "take": "Meta pays you to let the agent shop. Who pays, solved for a week.",
+      "related": [
+        "2026-12-15-vigstar1-agent-business-models",
+        "2026-12-16-omooretweets-sweetgreen-muse"
+      ]
+    },
+    {
+      "id": "2026-12-17-falcosc-moa-ai-patch",
+      "url": "https://x.com/falcosc/status/2133615542691066275?s=20",
+      "title": "MOA, an 'AI patch' worn behind the ear, claims to pick up whispered voice through the skin",
+      "author": "Falco Schneider (@falcosc)",
+      "source": "X",
+      "added": "2026-12-17",
+      "posted": "2026-12-17",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "innovation"
+      ],
+      "score": 3.5,
+      "status": "curated",
+      "blurb": "A small team in Palo Alto and Shenzhen takes $40 refundable reservations toward a $260 device that it says lets you talk to an AI hands-free in a noisy room. Shipping is set for March 2027. No independent test or technical detail yet, only a promo video. 4.2K views.",
+      "take": "this has to be bs",
       "related": []
     }
   ]
