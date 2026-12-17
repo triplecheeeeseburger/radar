@@ -8140,7 +8140,7 @@
         "ai",
         "agentic workflows"
       ],
-      "score": 7.0,
+      "score": 6.2,
       "status": "curated",
       "blurb": "Per Bloomberg, Skydive lets users tell ChatGPT what to do by voice or text and watch it operate the computer. It is rolling out in the ChatGPT desktop app for macOS to Pro users, outside the EEA and UK. Gurman calls it one of the most impressive features he has seen. 193K views.",
       "take": "Amazing, but no thanks",
@@ -8263,7 +8263,7 @@
         "browsers",
         "ai"
       ],
-      "score": 5.0,
+      "score": 6.9,
       "status": "curated",
       "blurb": "Every got early access and calls the update promising but buggy, with a lot to relearn. CEO Josh Miller told them: 'If you like Codex, then you are not who this is for.' The review is titled 'Dia Makes a Better Browser Than an AI Assistant.' A reply asks whether it was sponsored. 6K views.",
       "take": "Better browser than AI assistant.",
@@ -8302,7 +8302,7 @@
         "open models",
         "policy"
       ],
-      "score": 6.5,
+      "score": 6.1,
       "status": "curated",
       "blurb": "Per the poster, H.R. 11301 would require name, affiliation, verified email, phone and IP logging to download foreign open-weight models and any US fine-tune derived from them, including over CLI and API, plus government ID to upload. Fines are $50,000 per violation for platforms and $10,000 for false user information. Signers also include a16z, Unsloth, DHH, George Hotz and Nvidia VPs. Jeff Dean confirmed he signed. The poster says OpenAI and Anthropic have stayed silent. 42K views.",
       "take": "The open-model crowd shows up. Good.",
@@ -8340,7 +8340,7 @@
       "topics": [
         "browsers"
       ],
-      "score": 5.0,
+      "score": 6.8,
       "status": "curated",
       "blurb": "A Japanese productivity creator flags both changes from The Browser Company and links a video on five Arc replacements. 18K views.",
       "take": "opportunity",
@@ -8362,7 +8362,7 @@
         "browsers",
         "ai"
       ],
-      "score": 4.5,
+      "score": 6.7,
       "status": "curated",
       "blurb": "The CEO calls Splits his favorite Arc and Dia feature and says the team reworked it to help users get into flow faster. The top reply: 'I just wanna open websites, I don't need AI in my browser.' 74K views.",
       "take": "very cool UI",
@@ -8383,7 +8383,7 @@
         "browsers",
         "ai"
       ],
-      "score": 4.5,
+      "score": 6.6,
       "status": "curated",
       "blurb": "The Verge's write-up of the release frames it as The Browser Company looking for ways to work AI into normal browsing. 51K views.",
       "take": "good angle, but \"trying\" is not good enough",
@@ -8423,7 +8423,7 @@
       "topics": [
         "browsers"
       ],
-      "score": 4.0,
+      "score": 6.3,
       "status": "curated",
       "blurb": "Victor Kildahl started building Cra in October to keep the Arc features he didn't want to lose: Spaces with profiles, pinned tabs, self-tidying Today tabs and Peek. A user calls it the best Arc alternative so far and says it uses far less memory than Arc.",
       "take": "oook",
@@ -8502,7 +8502,7 @@
         "browsers",
         "ai"
       ],
-      "score": 4.5,
+      "score": 6.5,
       "status": "curated",
       "blurb": "His screenshot shows Dia's address bar sending a typed query to Chat by default, with Google search as the second option. He wrote it while searching for Dia alternatives. 'I am here to browse. If I was here to chat I wouldn't be opening a browser.' A reply says the default can be changed in settings. 8.7K views.",
       "take": "ouch",
@@ -8525,7 +8525,7 @@
         "ai",
         "agentic workflows"
       ],
-      "score": 4.5,
+      "score": 6.4,
       "status": "curated",
       "blurb": "Replying to Sunil Pai, who is surprised AI browsers haven't taken off since the browser is everyone's work surface. Posted the week Arc shuts down. 12K views.",
       "take": "A CLI and an MCP. That was the whole bar.",
