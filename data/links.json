@@ -77,7 +77,7 @@
       "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. Anthropic publishes what 490,074 people told it they want from AI. And DatologyAI is reported at $1B."
     },
     "2026-12-14": {
-      "tldr": "South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**, which would require ID to download foreign open models. Nobody has a working business model for personal agents yet. They burn compute, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**. Browsers shuffle: Dia goes paid, Arc shuts down in a week, and indie Cra launches as a replacement. An open-source project reconstructs MacBook typing from **motion sensors** alone, and European founders and VCs form their own lobby."
+      "tldr": "Dia is getting pummeled for the recent agentic integrations. Users want a browser that browses by default, Dia went paid, and Arc shuts down in a week while indie Cra steps in. South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**. Nobody has a working business model for personal agents yet, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**, and a French reviewer sends back his Muse Charm. a16z predicts agents will hire and pay other agents in 2027. An open-source project reconstructs MacBook typing from **motion sensors** alone."
     }
   },
   "entries": [
@@ -8447,6 +8447,109 @@
       "status": "curated",
       "blurb": "A joke post about Mistral advertising in San Francisco. Replies point to Inkling, Ergo and Beam as other open models with SF ads. 3.5K views.",
       "take": "Mistral survives in the US",
+      "related": []
+    },
+    {
+      "id": "2026-12-17-milesdeutscher-a16z-2027-predictions",
+      "url": "https://x.com/milesdeutscher/status/2133530451927249240?s=20",
+      "title": "a16z's 2027 predictions: AI agents hire and pay other agents, companies allocate AI budgets like hedge funds, and robots gain value as they age",
+      "author": "Miles Deutscher (@milesdeutscher)",
+      "source": "X",
+      "added": "2026-12-17",
+      "posted": "2026-12-17",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "innovation"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "A summary of five of the 25 predictions from a16z Frontier's 'Big Ideas for 2027'. Agents get their own job market, so a $500 budget can hire agents for a website, research and marketing. Employees get AI budgets by return on spend. Robots learn new tasks after purchase, which complicates how lenders value them. Agents shop before you ask, using signals from a fridge or wearable. Computers built on living neurons see first commercial use in drug discovery. 155K views.",
+      "take": "yeah, crazy stuff",
+      "related": []
+    },
+    {
+      "id": "2026-12-17-juliencdt-muse-charm-review",
+      "url": "https://x.com/juliencdt/status/2133486866519249237?s=20",
+      "title": "French tech journalist Julien Cadot sends back his Muse Charm: cute and capable, but it can't replace the phone, so use the app",
+      "author": "Julien Cadot (@juliencdt)",
+      "source": "X",
+      "added": "2026-12-17",
+      "posted": "2026-12-17",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "culture"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "He praises the design, the avatars and microphones that work in noise, and says it handles email, calendar, docs and research. But it can't pay, take usable photos, navigate or unlock anything, it is verbose and repeats what he says, and it saves no time over pulling out a phone. He notes Meta brought Muse to Ray-Ban glasses the day before, which leaves less reason to buy a Charm. Posted in French. 25K views.",
+      "take": "Cute, but it's the Muse app on a strap.",
+      "related": []
+    },
+    {
+      "id": "2026-12-17-erikinfour-browser-should-browse",
+      "url": "https://x.com/erikinfour/status/2133255436694376931?s=20",
+      "title": "Erik Nelson on Dia defaulting the address bar to chat: 'the worst thing a browser can do is not browse by default'",
+      "author": "Erik Nelson (@erikinfour)",
+      "source": "X",
+      "added": "2026-12-17",
+      "posted": "2026-12-16",
+      "week": "2026-12-14",
+      "topics": [
+        "browsers",
+        "ai"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "His screenshot shows Dia's address bar sending a typed query to Chat by default, with Google search as the second option. He wrote it while searching for Dia alternatives. 'I am here to browse. If I was here to chat I wouldn't be opening a browser.' A reply says the default can be changed in settings. 8.7K views.",
+      "take": "ouch",
+      "related": [
+        "2026-12-16-joshm-dia-splits",
+        "2026-12-16-verge-dia-split-screen"
+      ]
+    },
+    {
+      "id": "2026-12-17-rhyssullivan-arc-cli-mcp",
+      "url": "https://x.com/RhysSullivan/status/2133450074785296731?s=20",
+      "title": "Rhys Sullivan: if Arc had shipped a CLI and MCP, it would be the biggest browser in the world today",
+      "author": "Rhys (@RhysSullivan)",
+      "source": "X",
+      "added": "2026-12-17",
+      "posted": "2026-12-16",
+      "week": "2026-12-14",
+      "topics": [
+        "browsers",
+        "ai",
+        "agentic workflows"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "Replying to Sunil Pai, who is surprised AI browsers haven't taken off since the browser is everyone's work surface. Posted the week Arc shuts down. 12K views.",
+      "take": "A CLI and an MCP. That was the whole bar.",
+      "related": [
+        "2026-12-16-reinotion-dia-paid-arc-shutdown"
+      ]
+    },
+    {
+      "id": "2026-12-17-lindictive-scope-delivery-benchmark",
+      "url": "https://x.com/lindictive/status/2132897088040313164?s=42",
+      "title": "Scope (YC) gives away 250 free lunches in SF to benchmark whether food delivery apps get orders exactly right",
+      "author": "Lin (@lindictive)",
+      "source": "X",
+      "added": "2026-12-17",
+      "posted": "2026-12-15",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "Participants give their exact usual lunch order and report whether it arrived correctly. 13.6K views.",
+      "take": "agentic orders experiments in SF",
       "related": []
     }
   ]
