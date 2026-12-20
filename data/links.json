@@ -77,7 +77,7 @@
       "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. Anthropic publishes what 490,074 people told it they want from AI. And DatologyAI is reported at $1B."
     },
     "2026-12-14": {
-      "tldr": "Dia is getting pummeled for the recent agentic integrations. Users want a browser that browses by default, Dia went paid, and Arc shuts down in a week while indie Cra steps in. Open models have a big week: **Mistral 5** arrives by torrent and becomes the top open model outside China, Meta releases **Muse Glimmer 1.5** to run on one consumer GPU, and Pluralis serves a 1.6T model across seven countries over the public internet. Meanwhile Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**. South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Nobody has a working business model for personal agents yet, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**, Meta pays $25 toward first Walmart orders through it, and a French reviewer sends back his Muse Charm. An open-source project reconstructs MacBook typing from **motion sensors** alone."
+      "tldr": "Dia is getting pummeled for the recent agentic integrations. Users want a browser that browses by default, Dia went paid, and Arc shuts down in a week while indie Cra steps in. Open models have a big week: **Mistral 5** arrives by torrent and becomes the top open model outside China, Meta releases **Muse Glimmer 1.5** to run on one consumer GPU, and Pluralis serves a 1.6T model across seven countries over the public internet. Meanwhile Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**. Anthropic says its next Opus will block research on LLM pretraining, and a staffer asking to see a developer's methods turns it into a PR fight. South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Nobody has a working business model for personal agents yet, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**, Meta pays $25 toward first Walmart orders through it, and a French reviewer sends back his Muse Charm. An open-source project reconstructs MacBook typing from **motion sensors** alone."
     }
   },
   "entries": [
@@ -8717,6 +8717,26 @@
       "related": [
         "2026-12-16-ns123abc-trace-act-open-letter"
       ]
+    },
+    {
+      "id": "2026-12-20-firstadopter-anthropic-pretraining-block",
+      "url": "https://x.com/firstadopter/status/2134519679301361853?s=20",
+      "title": "Anthropic will block LLM pretraining research in its next Opus model, and a staffer's request to see a developer's methods draws an 'Orwellian' backlash",
+      "author": "tae kim (@firstadopter)",
+      "source": "X",
+      "added": "2026-12-20",
+      "posted": "2026-12-19",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "frontier models",
+        "policy"
+      ],
+      "score": 6.5,
+      "status": "curated",
+      "blurb": "Anthropic's Sam McCandlish says that starting with the next Opus, Claude will visibly block research on LLM pretraining and fall back to an earlier model for that work. Ostris, the developer of AI Toolkit, says Claude becomes a '$200/month paperweight' for him. An Anthropic communications staffer replies that fine-tuning is not targeted and Opus 5.5 stays available, but says he'd need to see the exact methods of Ostris's image tokenizer and hybrid model work. 401K views.",
+      "take": "wawawawawa",
+      "related": []
     }
   ]
 }
