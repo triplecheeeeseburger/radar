@@ -77,7 +77,7 @@
       "tldr": "Notion, OpenAI, Microsoft and Nvidia start an **Interoperable Context** working group, so customer context moves with you across models and agents. Anthropic, Google and Meta aren't in it. Washington turns to **open weights**: a House bill would make Hugging Face and GitHub register people who move powerful Chinese models, and the SAFE AI Act draft could block US weight releases. Personal agents keep spreading: Morgan Stanley says **22%** of consumers used one last month, Decagon sees agent calls up 5x, Mercury's discovery is up 10x since adopting the Personal Agent Protocol, and Meta brings **Muse** to the EU and Norway. Agents still hit walls, though: one user says more than half the sites blocked his on Black Friday. Opera adds **WebMCP**, so its built-in AI can use a site's own tools. Shopify's **Catalog** hands products to agents directly, while Instinct's founder says assistants can't run on ads. Anthropic publishes what 490,074 people told it they want from AI. And DatologyAI is reported at $1B."
     },
     "2026-12-14": {
-      "tldr": "Dia is getting pummeled for the recent agentic integrations. Users want a browser that browses by default, Dia went paid, and Arc shuts down in a week while indie Cra steps in. South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**, and Mistral drops two open models as torrent links. Nobody has a working business model for personal agents yet, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**, Meta pays $25 toward first Walmart orders through it, and a French reviewer sends back his Muse Charm. a16z predicts agents will hire and pay other agents in 2027. An open-source project reconstructs MacBook typing from **motion sensors** alone."
+      "tldr": "Dia is getting pummeled for the recent agentic integrations. Users want a browser that browses by default, Dia went paid, and Arc shuts down in a week while indie Cra steps in. Open models have a big week: **Mistral 5** arrives by torrent and becomes the top open model outside China, Meta releases **Muse Glimmer 1.5** to run on one consumer GPU, and Pluralis serves a 1.6T model across seven countries over the public internet. Meanwhile Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**. South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Nobody has a working business model for personal agents yet, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**, Meta pays $25 toward first Walmart orders through it, and a French reviewer sends back his Muse Charm. An open-source project reconstructs MacBook typing from **motion sensors** alone."
     }
   },
   "entries": [
@@ -8615,6 +8615,108 @@
       "blurb": "A small team in Palo Alto and Shenzhen takes $40 refundable reservations toward a $260 device that it says lets you talk to an AI hands-free in a noisy room. Shipping is set for March 2027. No independent test or technical detail yet, only a promo video. 4.2K views.",
       "take": "this has to be bs",
       "related": []
+    },
+    {
+      "id": "2026-12-20-tristanlecourt-mistral-5-index",
+      "url": "https://x.com/tristanlecourt/status/2133648627918831665?s=20",
+      "title": "Mistral 5 Flash scores 40 on the Artificial Analysis Intelligence Index, the top open-weight model built outside China and #3 overall",
+      "author": "Tristan Lecourtois (@tristanlecourt)",
+      "source": "X",
+      "added": "2026-12-20",
+      "posted": "2026-12-17",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "open models",
+        "frontier models"
+      ],
+      "score": 6.0,
+      "status": "curated",
+      "blurb": "The torrent-dropped models turn out to be Mistral 5. Flash (422B, 24B active) jumps 14 points over Mistral Large 4 and beats Amazon Ergo's 38 with less than half the active parameters, at $0.83 per task against $1.67. Nano (95B, 7B active) scores 36 at $0.48 per task, roughly 4x cheaper than Claude Haiku 5.5 at a similar score. Mistral now holds two of the top five open-weight spots. 19K views.",
+      "take": "Mistral went from meme account to the top open model outside China.",
+      "related": [
+        "2026-12-17-kimmonismus-mistral-nemochonk-torrents"
+      ]
+    },
+    {
+      "id": "2026-12-20-shirishh-meta-muse-glimmer-1-5",
+      "url": "https://x.com/shiri_shh/status/2134052001059385611?s=20",
+      "title": "Meta releases Muse Glimmer 1.5, a 30B open-weights model for agents and coding that runs locally on one consumer GPU",
+      "author": "shirish (@shiri_shh)",
+      "source": "X",
+      "added": "2026-12-20",
+      "posted": "2026-12-18",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "open models",
+        "agentic workflows"
+      ],
+      "score": 6.0,
+      "status": "curated",
+      "blurb": "Meta calls it best-in-class for agentic and coding work and says it runs on a supported Mac or PC. The poster says it handles 1M-token context offline on a single 32GB machine. Performance claims are Meta's own. 233K views.",
+      "take": "haven't tested yet but what?!",
+      "related": []
+    },
+    {
+      "id": "2026-12-20-pluralis-deepseek-v4-pro-distributed",
+      "url": "https://x.com/Pluralis/status/2133333050071408781?s=20",
+      "title": "Pluralis serves the 1.6T-parameter DeepSeek V4 Pro across 11 GPUs in 7 European countries over the public internet",
+      "author": "Pluralis Research (@Pluralis)",
+      "source": "X",
+      "added": "2026-12-20",
+      "posted": "2026-12-16",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "open models",
+        "infrastructure"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "The RTX PRO 6000s form a ring, each holding a slice of the model's layers and passing activations to the next, so every decoding step travels hundreds of kilometers. V4 Pro runs at 17.8 tokens per second per stream and V4 Flash at 76.4. Pluralis says it is the first to serve 1T+ models this way and open-sourced the inference engine, GPU kernels and placement algorithm under Apache 2.0. 90K views.",
+      "take": "A 1.6T model on 11 GPUs in 7 countries, over the public internet.",
+      "related": []
+    },
+    {
+      "id": "2026-12-20-aaronp613-apple-agents-job-post",
+      "url": "https://x.com/aaronp613/status/2134407963657798032?s=20",
+      "title": "Apple job posting: 'We are building the next generation of agents and deploying them at the largest customer scale in the world'",
+      "author": "Aaron (@aaronp613)",
+      "source": "X",
+      "added": "2026-12-20",
+      "posted": "2026-12-19",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "agentic workflows"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "A line from an Apple job listing posted December 18. A reply jokes that new hires should expect their work to ship in 24 months or more. 9K views.",
+      "take": "Apple says 'next generation of agents.' Show me.",
+      "related": []
+    },
+    {
+      "id": "2026-12-20-ollama-open-models-must-win",
+      "url": "https://x.com/ollama/status/2133749898701054000?s=20",
+      "title": "Ollama: 'open models must win'",
+      "author": "ollama (@ollama)",
+      "source": "X",
+      "added": "2026-12-20",
+      "posted": "2026-12-17",
+      "week": "2026-12-14",
+      "topics": [
+        "ai",
+        "open models"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "A one-line post in the week of the TRACE Act open letter and Mistral 5. 489K views.",
+      "take": "Open models must win. Agreed.",
+      "related": [
+        "2026-12-16-ns123abc-trace-act-open-letter"
+      ]
     }
   ]
 }
