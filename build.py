@@ -24,6 +24,7 @@ CSS = """
   --black: #0d0d0d; --gray: #6b6b6b; --mid: #999; --rule: #e0e0e0; --bg-subtle: #f6f5f2;
   --serif: 'Libre Baskerville', Georgia, serif; --sans: 'DM Sans', system-ui, sans-serif;
   --mono: 'SF Mono','Fira Code','Courier New',monospace;
+  --featured: #FF6A00; --featured-tint: rgba(255,106,0,0.06);
 }
 html { scroll-behavior: smooth; }
 body { background: #fff; color: var(--black); font-family: var(--sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
@@ -62,6 +63,9 @@ section:last-child { border-bottom: none; }
 .score { display: block; font-family: var(--mono); font-size: 13px; color: var(--black); margin-top: 4px; }
 .score.pending { color: var(--mid); }
 .related-note { display: block; font-size: 11px; color: var(--mid); margin-top: 5px; }
+.entry.featured { border: 2px solid var(--featured); border-radius: 6px; background: var(--featured-tint); padding: 17px 16px; margin: 0 0 10px; }
+.featured-label { display: block; margin-bottom: 7px; }
+.featured-label .topic-pill { color: var(--featured); border-color: var(--featured); background: transparent; font-weight: 600; }
 .week-row { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--rule); text-decoration: none; color: inherit; }
 .week-row:first-child { border-top: 1px solid var(--rule); }
 .week-title { font-family: var(--serif); font-size: 14px; }
@@ -151,10 +155,13 @@ def render_entry(e, rank, all_by_id):
         score = f'<span class="score">{e["score"]:.1f}</span>'
     posted = e.get("posted") or e.get("added")
     take = f'<span class="entry-take"><span class="take-label">Dan\'s take</span>{esc(e["take"])}</span>' if e.get("take") else ""
-    return f"""<a class="entry" href="{esc(e['url'])}" target="_blank" rel="noopener">
+    featured = e.get("featured") is True
+    cls = "entry featured" if featured else "entry"
+    flabel = '<span class="featured-label"><span class="topic-pill">Featured</span></span>\n    ' if featured else ""
+    return f"""<a class="{cls}" href="{esc(e['url'])}" target="_blank" rel="noopener">
   <span class="rank">{rank:02d}</span>
   <span>
-    <span class="entry-title">{esc(e['title'])}</span>
+    {flabel}<span class="entry-title">{esc(e['title'])}</span>
     <span class="entry-blurb">{esc(e['blurb'])}</span>
     {take}
     <span class="entry-topics">{topics}</span>{rel}
@@ -165,8 +172,13 @@ def render_entry(e, rank, all_by_id):
   </span>
 </a>"""
 
+def rank_entries(entries):
+    # Featured entries first, then by score (highest first); unscored entries last.
+    return sorted(entries, key=lambda e: (e.get("featured") is not True,
+                                          e.get("score") is None, -(e.get("score") or 0)))
+
 def render_week_body(week_iso, entries, all_by_id, is_current):
-    entries = sorted(entries, key=lambda e: (e.get("score") is None, -(e.get("score") or 0)))
+    entries = rank_entries(entries)
     rows = "\n".join(render_entry(e, i + 1, all_by_id) for i, e in enumerate(entries))
     label = "This Week" if is_current else "Archived Week"
     tldr = DATA.get("weeks", {}).get(week_iso, {}).get("tldr", "")
@@ -184,7 +196,7 @@ def render_week_body(week_iso, entries, all_by_id, is_current):
 </section>"""
 
 def render_week_markdown(week_iso, entries):
-    entries = sorted(entries, key=lambda e: (e.get("score") is None, -(e.get("score") or 0)))
+    entries = rank_entries(entries)
     tldr = DATA.get("weeks", {}).get(week_iso, {}).get("tldr", "")
     lines = [f"# {SITE['title']} — {fmt_week(week_iso)}", ""]
     if tldr:
@@ -193,7 +205,8 @@ def render_week_markdown(week_iso, entries):
     for i, e in enumerate(entries, 1):
         score = f"{e['score']:.1f}" if e.get("score") is not None else "pending"
         posted = e.get("posted") or e.get("added")
-        lines.append(f"### {i}. {e['title']} — {score}")
+        star = "★ Featured · " if e.get("featured") is True else ""
+        lines.append(f"### {star}{i}. {e['title']} — {score}")
         lines.append("")
         lines.append(f"*{e['source']} · {e['author']} · {weekday(posted)}*")
         lines.append("")
