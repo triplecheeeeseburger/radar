@@ -8754,7 +8754,7 @@
       "score": 6.0,
       "status": "curated",
       "blurb": "Since macOS 13, two daemons have built a triple store in ~/Library/IntelligencePlatform with 181 entity classes and 278 predicates, 57 of them covering activities such as sleeping, commuting and exercising. Inputs include Contacts, Photos, Calendar, Messages, Mail, Family Sharing, Medical ID, Screen Time and location. The authors reverse-engineered it on macOS 26, call it a single point of failure for privacy, and released iKnow, an open-source dashboard for reading your own graph. Which data actually fills each class is their inference.",
-      "take": "seminal research on Apple Intelligence from our own Michal Bazyli",
+      "take": "seminal research on Apple Intelligence from Dario Pasquini and our own Michal Bazyli.",
       "related": [],
       "featured": true
     }

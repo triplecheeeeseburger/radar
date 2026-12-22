@@ -53,6 +53,7 @@ section:last-child { border-bottom: none; }
 .rank { font-family: var(--mono); font-size: 12px; color: var(--mid); }
 .entry-title { font-family: var(--serif); font-size: 15px; line-height: 1.5; }
 .entry-blurb { display: block; font-size: 12.5px; color: var(--gray); font-style: italic; margin-top: 5px; line-height: 1.65; font-family: var(--sans); }
+.entry-title, .entry-blurb { overflow-wrap: anywhere; }
 .entry-take { display: block; font-size: 12.5px; color: var(--black); margin-top: 6px; line-height: 1.65; font-family: var(--sans); }
 .take-label { font-weight: 600; text-transform: uppercase; font-size: 10px; letter-spacing: 0.06em; color: var(--mid); margin-right: 6px; }
 .entry-topics { display: block; margin-top: 7px; }
@@ -76,8 +77,8 @@ footer a { color: inherit; }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 640px) {
   nav { padding: 14px 20px; } nav ul { gap: 16px; } main { padding: 0 22px; }
-  .entry { grid-template-columns: 26px 1fr; }
-  .entry-meta { grid-column: 2; text-align: left; margin-top: 4px; }
+  .entry { grid-template-columns: 26px minmax(0, 1fr); }
+  .entry-meta { grid-column: 2; text-align: left; margin-top: 4px; white-space: normal; flex-wrap: wrap; }
   .entry-meta .src, .score { display: inline; margin-right: 10px; }
 }
 """
