@@ -78,6 +78,9 @@
     },
     "2026-12-14": {
       "tldr": "Dia is getting pummeled for the recent agentic integrations. Users want a browser that browses by default, Dia went paid, and Arc shuts down in a week while indie Cra steps in. Open models have a big week: **Mistral 5** arrives by torrent and becomes the top open model outside China, Meta releases **Muse Glimmer 1.5** to run on one consumer GPU, and Pluralis serves a 1.6T model across seven countries over the public internet. Meanwhile Jeff Dean, Yann LeCun, Hugging Face and 1,719 academics sign against the **TRACE Act**. Anthropic says its next Opus will block research on LLM pretraining, and a staffer asking to see a developer's methods turns it into a PR fight. South Korea starts giving all 52 million citizens a free, government-subsidized **AI agent**. OpenAI launches **Skydive**, which runs your Mac by voice, and critics balk at handing a beta full access. Nobody has a working business model for personal agents yet, and when one buys the wrong thing, it's not clear who pays. Sweetgreen becomes the first restaurant on **Muse**, Meta pays $25 toward first Walmart orders through it, and a French reviewer sends back his Muse Charm. Eighth Rank maps the **personal knowledge graph** macOS builds about you from Contacts, Messages, Mail, Photos and location. An open-source project reconstructs MacBook typing from **motion sensors** alone."
+    },
+    "2026-12-21": {
+      "tldr": "Google will ban **AI agents and agentic browsers** from its ad platforms in January and push advertisers to its APIs. Disclosed cyber incidents hit **509** in 90 days, most since mid-November. A Shenzhen supply-chain rumor says OpenAI's first device is a $199 screenless box with an offline model and eSIM, built to get around the phone. Chat keeps taking hits as the AI interface, and builders deep in voice and computer use expect desktop and web apps to collapse within three years."
     }
   },
   "entries": [
@@ -8757,6 +8760,96 @@
       "take": "seminal research on Apple Intelligence from Dario Pasquini and our own Michal Bazyli.",
       "related": [],
       "featured": true
+    },
+    {
+      "id": "2026-12-22-jeromysonne-google-bans-agentic-browsers-ads",
+      "url": "https://x.com/JeromySonne/status/2135443494823227599?s=20",
+      "title": "Google will ban AI agents and agentic browsers from its ad platforms in January 2027 and push advertisers to official APIs",
+      "author": "Jeromy Sonne (@JeromySonne)",
+      "source": "X",
+      "added": "2026-12-22",
+      "posted": "2026-12-22",
+      "week": "2026-12-21",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "browsers"
+      ],
+      "score": 7.0,
+      "status": "curated",
+      "blurb": "A Google DV360 notice says the Platform Program Policies will prohibit autonomous browser environments, AI agents, agentic browsers and similar tools from scraping, accessing or modifying Google's ad interfaces, accounts, campaigns or data unless Google permits it. Advertisers using third-party agents, cloud VMs or scripts on the Display & Video 360 web UI must move to the Google Marketing Platform or Ad Manager APIs. The poster runs a company that protects advertisers from bots. 45K views.",
+      "take": "Google bans agentic browsers from its ad tools. Use the API or get out."
+    },
+    {
+      "id": "2026-12-22-sytaylor-cyber-incidents-90-days",
+      "url": "https://x.com/sytaylor/status/2135045941560291595?a=-dvOe04KfwKu1RYg_TQ&s=20",
+      "title": "Publicly disclosed cyber incidents hit 509 in 90 days, with most since mid-November",
+      "author": "Simon Taylor (@sytaylor)",
+      "source": "X",
+      "added": "2026-12-22",
+      "posted": "2026-12-21",
+      "week": "2026-12-21",
+      "topics": [
+        "cybersecurity"
+      ],
+      "score": 6.0,
+      "status": "curated",
+      "blurb": "A tracker chart by Nigel Walsh counts 509 disclosed incidents across all countries and industries from September 22 to December 21. The cumulative line stays under 100 until mid-November, then climbs steeply. The chart covers public disclosures only. 446K views.",
+      "take": "509 in 90 days. Most of them since mid-November."
+    },
+    {
+      "id": "2026-12-22-macroyuvo-openai-screenless-box-rumor",
+      "url": "https://x.com/MacroYuvo/status/2134647255705755854?s=20",
+      "title": "Rumor from Shenzhen's supply chain: OpenAI's first device is a $199 screenless compute box with an offline model and eSIM",
+      "author": "MacroYu (@MacroYuvo)",
+      "source": "X",
+      "added": "2026-12-22",
+      "posted": "2026-12-20",
+      "week": "2026-12-21",
+      "topics": [
+        "ai",
+        "innovation"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "The poster says a new OpenAI entity in Shanghai had Luxshare prototype a lighter-sized device built to get around phone makers' control of the entry point. Claims: a 500,000-unit pilot run, $68 bill of materials, a March launch, and $199 with six months of Plus. A Chinese phone maker reportedly met to restrict its background Bluetooth access. The poster asks readers to judge the leak's reliability. Unverified. Posted in Chinese. 504K views.",
+      "take": "A $199 screenless box to get around the phone. Rumor, but the logic holds."
+    },
+    {
+      "id": "2026-12-22-armanhezarkhani-chat-wrong-ui",
+      "url": "https://x.com/ArmanHezarkhani/status/2134759581024997450?s=20",
+      "title": "Arman Hezarkhani: chat is 'so obviously the wrong UI for AI', and whoever fixes it is the next Steve Jobs",
+      "author": "Arman Hezarkhani (@ArmanHezarkhani)",
+      "source": "X",
+      "added": "2026-12-22",
+      "posted": "2026-12-20",
+      "week": "2026-12-21",
+      "topics": [
+        "ai",
+        "culture"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "A one-line claim, followed by a thread of contrarian beliefs: vertical AI startups fail within a year, moats are dead, and focus no longer works as a strategy. 130K views.",
+      "take": "Everyone agrees chat is wrong. Nobody has shipped the replacement."
+    },
+    {
+      "id": "2026-12-22-ianlapham-voice-computer-use-collapse",
+      "url": "https://x.com/ianlapham/status/2135094214090240421?s=20",
+      "title": "Ian Lapham: go deep on voice and computer use and you see most desktop and web apps collapsing within 2-3 years",
+      "author": "Ian Lapham (@ianlapham)",
+      "source": "X",
+      "added": "2026-12-22",
+      "posted": "2026-12-21",
+      "week": "2026-12-21",
+      "topics": [
+        "ai",
+        "agentic workflows"
+      ],
+      "score": 4.0,
+      "status": "curated",
+      "blurb": "He expects a new kind of human-computer interaction: keyboards shrinking and disappearing, generative work setups for knowledge workers, and software that reshapes itself on demand. The top reply: every open office in SF is about to sound like a call center. 34K views.",
+      "take": "Two to three years is bold. The direction isn't."
     }
   ]
 }
