@@ -81,6 +81,9 @@
     },
     "2026-12-21": {
       "tldr": "Google will ban **AI agents and agentic browsers** from its ad platforms in January and push advertisers to its APIs. Disclosed cyber incidents hit **509** in 90 days, most since mid-November. A Shenzhen supply-chain rumor says OpenAI's first device is a $199 screenless box with an offline model and eSIM, built to get around the phone. Chat keeps taking hits as the AI interface, and builders deep in voice and computer use expect desktop and web apps to collapse within three years."
+    },
+    "2026-12-28": {
+      "tldr": "Google confirms a hacker stole code for **Gemini 4 Hydrogen and Carbon** over Christmas through an employee credential, the first known theft from a frontier lab. The New York Times publishes a recording of Meta's Alexandr Wang telling founders AI will replace them, and he apologizes for his language. Europe starts on **EUROPA**, a trillion-parameter open model. Indie builders ask why nobody uses what they ship, and levelsio says software is going ephemeral. A Humane veteran tells the AI Pin story from inside."
     }
   },
   "entries": [
@@ -8850,6 +8853,158 @@
       "status": "curated",
       "blurb": "He expects a new kind of human-computer interaction: keyboards shrinking and disappearing, generative work setups for knowledge workers, and software that reshapes itself on demand. The top reply: every open office in SF is about to sound like a call center. 34K views.",
       "take": "Two to three years is bold. The direction isn't."
+    },
+    {
+      "id": "2026-12-30-kimmonismus-google-gemini-code-stolen",
+      "url": "https://x.com/kimmonismus/status/2137935337619902566?s=20",
+      "title": "Google confirms a hacker stole code for Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas, using an employee credential",
+      "author": "Chubby (@kimmonismus)",
+      "source": "X",
+      "added": "2026-12-30",
+      "posted": "2026-12-29",
+      "week": "2026-12-28",
+      "topics": [
+        "cybersecurity",
+        "ai",
+        "frontier models"
+      ],
+      "score": 7.5,
+      "status": "curated",
+      "blurb": "On December 24 and 25, an attacker exploited a vulnerability involving an employee credential to copy code from the two models in a standalone cloud testing environment, per Google security leads Heather Adkins and Chris Betz. Google says it blocked the access. Reuters calls it the first known theft from a frontier lab. Whether model weights were taken is not public. 700K views.",
+      "take": "First known theft from a frontier lab. An employee credential, again."
+    },
+    {
+      "id": "2026-12-30-dummerspast39-alexandr-wang-nyt-recording",
+      "url": "https://x.com/dummerspast39/status/2138014472199401493?s=20",
+      "title": "NYT recording: Meta's Alexandr Wang told startup founders AI will be better at building businesses than humans; he apologizes for his language",
+      "author": "Binkg (@dummerspast39)",
+      "source": "X",
+      "added": "2026-12-30",
+      "posted": "2026-12-29",
+      "week": "2026-12-28",
+      "topics": [
+        "ai",
+        "culture"
+      ],
+      "score": 6.5,
+      "status": "curated",
+      "blurb": "The New York Times obtained and verified a 45-minute recording from a summer founder retreat hosted by Greenoaks, in which Meta's chief AI officer used profanity and a slur and said AI would replace the people in the room. Wang apologized for 'totally dumb and wrong' language and said he had been asked to provoke debate. The poster contrasts it with his public line weeks ago against a 'handover' of society to AI. 222K views.",
+      "take": "The private version of the pitch."
+    },
+    {
+      "id": "2026-12-30-mossyish-europa-trillion-open-model",
+      "url": "https://x.com/mossyish/status/2137884634654622095?s=20",
+      "title": "EUROPA: an EU-backed trillion-parameter open-source model led by Domyn and Fraunhofer, targeting a first release in 2027",
+      "author": "Moss (@mossyish)",
+      "source": "X",
+      "added": "2026-12-30",
+      "posted": "2026-12-29",
+      "week": "2026-12-28",
+      "topics": [
+        "ai",
+        "open models",
+        "policy"
+      ],
+      "score": 5.5,
+      "status": "curated",
+      "blurb": "Backed by the European Commission and trained on Europe's public supercomputers, including JUPITER. It targets all 24 official EU languages, with open weights and training recipes. The team has tested pre-training at 952B parameters (32.8B active, MoE). Details are the poster's summary. 26K views.",
+      "take": "A trillion-parameter open model from Europe. 2027 is the test."
+    },
+    {
+      "id": "2026-12-30-yanirnulman-humane-inside",
+      "url": "https://www.yanirnulman.com/humane",
+      "title": "Humane's employee #4 writes up seven years of the AI Pin: prototypes, the palm laser display and a keyboard that bends around your finger",
+      "author": "Yanir Nulman",
+      "source": "Web",
+      "added": "2026-12-30",
+      "posted": "2026-12-28",
+      "week": "2026-12-28",
+      "topics": [
+        "ai",
+        "innovation",
+        "culture"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "He joined in 2019 as an intern and stayed to April 2026. The write-up covers the hardware's path from development board to mass production, a touchpad thrown off by heat expansion, the limits of projecting a display onto skin, and a one-line palm keyboard that hides unlikely letters. His X post announcing it drew 256K views.",
+      "take": "The AI Pin story from inside, finally."
+    },
+    {
+      "id": "2026-12-30-levelsio-ephemeral-software",
+      "url": "https://x.com/levelsio/status/2137130869139931146?s=20",
+      "title": "levelsio: software is becoming ephemeral and personal, generated on demand for whoever asked, so the only thing people use will be the AI",
+      "author": "@levelsio",
+      "source": "X",
+      "added": "2026-12-30",
+      "posted": "2026-12-27",
+      "week": "2026-12-28",
+      "topics": [
+        "ai",
+        "agentic workflows",
+        "culture"
+      ],
+      "score": 5.0,
+      "status": "curated",
+      "blurb": "Replying to 'everyone is building something and no one is using anything', he says software will be generated in hours, then minutes, then milliseconds, with agents building it before you ask. The exceptions are products with network effects, distribution or capital. 348K views.",
+      "take": "100%",
+      "related": [
+        "2026-12-30-danielnguyenx-indie-software-2027"
+      ]
+    },
+    {
+      "id": "2026-12-30-danielnguyenx-indie-software-2027",
+      "url": "https://x.com/daniel_nguyenx/status/2137036084207145398?s=20",
+      "title": "'Everyone is building something and no one is using anything': the state of indie software in 2027",
+      "author": "Daniel Nguyen (@daniel_nguyenx)",
+      "source": "X",
+      "added": "2026-12-30",
+      "posted": "2026-12-26",
+      "week": "2026-12-28",
+      "topics": [
+        "ai",
+        "culture"
+      ],
+      "score": 4.5,
+      "status": "curated",
+      "blurb": "A line from a Hacker News discussion that he says sums up indie software now. 635K views.",
+      "take": "Everyone's shipping. Nobody's using.",
+      "related": [
+        "2026-12-30-levelsio-ephemeral-software"
+      ]
+    },
+    {
+      "id": "2026-12-30-adampnathan-us-china-flights-collapse",
+      "url": "https://x.com/adampnathan/status/2137186762623537526?s=20",
+      "title": "US-China flights collapse: 357 weekly nonstops on 47 routes in summer 2019, 100 on 21 routes this winter",
+      "author": "Adam Nathan (@adampnathan)",
+      "source": "X",
+      "added": "2026-12-30",
+      "posted": "2026-12-27",
+      "week": "2026-12-28",
+      "topics": [
+        "policy"
+      ],
+      "score": 3.5,
+      "status": "curated",
+      "blurb": "Counts are nonstop flights per week in each direction. 261K views.",
+      "take": "seemingly not related news.."
+    },
+    {
+      "id": "2026-12-30-miaailab-mac-browser-poll",
+      "url": "https://x.com/MiaAI_lab/status/2137542433919656233",
+      "title": "'What browser are you using on your Mac? Safari? Chrome? Brave? Other?'",
+      "author": "Mia (@MiaAI_lab)",
+      "source": "X",
+      "added": "2026-12-30",
+      "posted": "2026-12-28",
+      "week": "2026-12-28",
+      "topics": [
+        "browsers"
+      ],
+      "score": 3.0,
+      "status": "curated",
+      "blurb": "An open question that drew over 550 replies. 71K views.",
+      "take": "The question every browser team asks every day."
     }
   ]
 }
